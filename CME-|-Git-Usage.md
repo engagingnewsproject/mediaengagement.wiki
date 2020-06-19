@@ -348,7 +348,7 @@ If it is not [a hotfix](#heading=h.vhd3s4920ycf), the flow for a normal deployme
     ```
     $ git push staging stable          // push stable to staging
     ```
-
+    > In terminal VIM enter `:wq` to write the current file and exit.
 
 4. If all checks out well, push stable to production for the launch:
 
