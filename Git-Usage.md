@@ -1,4 +1,4 @@
-Direct links: **[Branching](https://github.com/engagingnewsproject/enp-platform/wiki/CME-%7C-Git-Usage/_edit#branching)    |    [Deployment Summary](#deployment-summary)**
+Direct links: **[Branching](#branching) | [Deployment Summary](#deployment-summary) | [Workflow Diagram](#workflow-diagram)**
 
 ## **Quick Working Guide**
 
@@ -313,22 +313,20 @@ If it is not [a hotfix](#heading=h.vhd3s4920ycf), the flow for a normal deployme
 2. If all checks out well, `master` gets merged into `stable`:
 
     ```
-    $ git checkout stable             // change to the stable branch
-    $ git merge master        // merge without the commit object so we can just tag the spot instead of having a separate commit. Kind of like an active, rolling release branch
+    $ git checkout stable                    // change to the stable branch
+    $ git merge master                       // merge without the commit object so we can just tag the spot instead of having a separate commit. Kind of like an active, rolling release branch
     ```
     > In terminal VIM enter `:wq` to write the current file and exit.
     ```
-    $ git tag -a <tag> -m "<and message if you want or just the tag>"                       // tags the fix
-    $ git push origin stable --tags                     // push tag changes
+    $ git tag -a <tag> -m "<and message if you want or just the tag>"    // tags the fix
+    $ git push origin stable --tags           // push tag changes
 
     ```
-
-
 
 3. Push stable to staging for testing:
 
     ```
-    $ git push staging stable          // push stable to staging
+    $ git push staging stable                 // push stable to staging
     ```
 
 4. If all checks out well, push stable to production for the launch:
@@ -346,16 +344,6 @@ If it is not [a hotfix](#heading=h.vhd3s4920ycf), the flow for a normal deployme
 2. If the merge issue is in the .css or .js files, rebuild production assets:  `$ npm run production `then commit it with the merge if it works.
 3. If someone updated something on the WP Engine codebase (like a wordpress update got run or a plugin added), it’ll throw an error when you try to push. You’ll need to pull from that source and resolve conflicts, if any.
 
-### 
-**Workflow Diagram**
+# Workflow Diagram
 
-
-
-
-<p id="gdcalert3" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image1.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert4">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image1.png "image_tooltip")
-
-
-_[gitflow-model.src.key](http://cl.ly/3V1b0c2F1H4024173S1M)_
+![Workflow Diagram](https://i.ibb.co/WP5xNFt/687474703a2f2f662e636c2e6c792f6974656d732f3369315a336e3154316b3339327231413351306d2f676974666c6f772d6d6f64656c2e3030312e706e67.png)
