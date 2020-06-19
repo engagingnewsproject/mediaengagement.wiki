@@ -343,6 +343,18 @@ If it is not [a hotfix](#heading=h.vhd3s4920ycf), the flow for a normal deployme
 1. Merge conflicts: `$ git merge --abort    // aborts the merge`
 2. If the merge issue is in the .css or .js files, rebuild production assets:  `$ npm run production `then commit it with the merge if it works.
 3. If someone updated something on the WP Engine codebase (like a wordpress update got run or a plugin added), it’ll throw an error when you try to push. You’ll need to pull from that source and resolve conflicts, if any.
+4. If you get a `failed to push some refs` error like this: 
+
+```
+ ! [rejected]          stable -> stable (fetch first)
+error: failed to push some refs to 'git@git.wpengine.com:production/cmengage.git'
+```
+
+AT YOUR OWN RISK run a force push:
+
+```
+git push -f production stable
+```
 
 # Workflow Diagram
 
