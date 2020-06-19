@@ -335,7 +335,9 @@ If it is not [a hotfix](#heading=h.vhd3s4920ycf), the flow for a normal deployme
     ```
     $ git checkout stable             // change to the stable branch
     $ git merge master        // merge without the commit object so we can just tag the spot instead of having a separate commit. Kind of like an active, rolling release branch
-
+    ```
+    > In terminal VIM enter `:wq` to write the current file and exit.
+    ```
     $ git tag -a <tag> -m "<and message if you want or just the tag>"                       // tags the fix
     $ git push origin stable --tags                     // push tag changes
 
@@ -348,7 +350,6 @@ If it is not [a hotfix](#heading=h.vhd3s4920ycf), the flow for a normal deployme
     ```
     $ git push staging stable          // push stable to staging
     ```
-    > In terminal VIM enter `:wq` to write the current file and exit.
 
 4. If all checks out well, push stable to production for the launch:
 
