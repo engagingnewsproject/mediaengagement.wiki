@@ -1,9 +1,9 @@
-
+Direct links: **[Branching](https://github.com/engagingnewsproject/enp-platform/wiki/CME-%7C-Git-Usage/_edit#branching)    |    [Deployment Summary](https://github.com/engagingnewsproject/enp-platform/wiki/CME-%7C-Git-Usage/_edit#deployment-summary)**
 
 ## **Quick Working Guide**
 
 
-##### 1. When you take on a task:
+### 1. When you take on a task:
 
 
 
@@ -11,72 +11,53 @@
 2. Assign this issue to yourself
 
 
-##### 2. Create your Git Branch
+### 2. Create your Git Branch
 
-**2.a. If this is a critical hotfix that needs to get released immediately: **
-
+##### a. If this is a critical hotfix that needs to get released immediately:
 
 ```
-$ git checkout -b hotfix-[hotfix-name] stable   // creates a local branch
-$ git push origin hotfix-[hotfix-name]          // makes the branch remotely available
+$ git checkout -b hotfix-[hotfix-name] stable      // creates a local branch
+$ git push origin hotfix-[hotfix-name]             // makes the branch remotely available
 ```
 
-
-**2.b. If this is a new feature/improvement:** 
-
+##### b. If this is a new feature/improvement:
 
 ```
 $ git checkout -b feature-[feature-name] master    // creates a local branch 
-$ git push origin feature-[feature-name]     // makes the branch remotely available
+$ git push origin feature-[feature-name]           // makes the branch remotely available
 ```
 
-
-**2.c. If this is a non-critical bugfix: **
-
+##### c. If this is a non-critical bugfix:
 
 ```
-$ git checkout -b bug-[bug-name] master   // creates a local branch
-$ git push origin bug-[bug-name]          // makes the branch remotely available
+$ git checkout -b bug-[bug-name] master           // creates a local branch
+$ git push origin bug-[bug-name]                  // makes the branch remotely available
 ```
 
-
-
-##### 3. Add your branch name and link to the branch on github to the trello card:
-
-Example: `feature-nav-menu-accessibility`: [https://github.com/engagingnewsproject/enp-platform/tree/feature-nav-menu-accessibility](https://github.com/engagingnewsproject/enp-platform/tree/feature-nav-menu-accessibility)
-
-
-##### 4. As work gets to stable stopping points or completion, push it to github:
-
+### 3. As work gets to stable stopping points or completion, push it to github:
 
 ```
-$ git push origin your-branch-name     // pushes branch to github
+$ git push origin your-branch-name                // pushes branch to github
 ```
 
+### 4. When your code is ready to be reviewed
+
+* Go to your branch on github.com and create a new pull request to be merged into master (or stable if a hotfix).
+
+* Drop any implementation notes into the github.com Issue and link the pull request to the github.com Issue in the Issue right sidebar.
 
 
-##### 5. When your code is ready to be reviewed, go to your branch on github.com and create a new pull request to be merged into master (or stable if a hotfix).
+##### 6. After your code is reviewed, 
 
-Drop any implementation notes into the PR comment and add a link to the corresponding Trello card: Example: “Making the nav menu accessible”: https://trello.com/c/JA1cyHea/making-the-nav-menu-accessible \
- \
-(you can find the trello card url by opening the card and then copy/pasting the url)
+* It will either be merged or comments will be left so you can finish up the issue. Go ahead and repeat from #1 while you wait for the review.
 
+* For deployment flow, see the [Deployment Summary](https://github.com/engagingnewsproject/enp-platform/wiki/CME-%7C-Git-Usage/_edit#deployment-summary).
 
-##### 6. After your code is reviewed, it will either be merged or comments will be left so you can finish up the issue. Go ahead and repeat from #1 while you wait for the review.
-
-For deployment flow, see the 
-
-<p id="gdcalert1" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: undefined internal link (link text: "Deployment Summary"). Did you generate a TOC? </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert2">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-[Deployment Summary](#heading=h.nzr4kgop9vet).
+# Branching
 
 
-## **Branching**
-
-
-### 
+#### 
 **Quick Legend**
-
 
 <table>
   <tr>
@@ -306,8 +287,7 @@ $ git push origin :hotfix-id                        // deletes the remote branch
 
 
 
-### 
-**Deployment Summary**
+# Deployment Summary
 
 Before doing any deployment, **make sure the .js and .css files are minified**.
 
