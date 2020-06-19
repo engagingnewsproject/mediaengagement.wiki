@@ -1,4 +1,4 @@
-Direct links: **[Branching](https://github.com/engagingnewsproject/enp-platform/wiki/CME-%7C-Git-Usage/_edit#branching)    |    [Deployment Summary](https://github.com/engagingnewsproject/enp-platform/wiki/CME-%7C-Git-Usage/_edit#deployment-summary)**
+Direct links: **[Branching](https://github.com/engagingnewsproject/enp-platform/wiki/CME-%7C-Git-Usage/_edit#branching)    |    [Deployment Summary](h#deployment-summary)**
 
 ## **Quick Working Guide**
 
