@@ -144,16 +144,13 @@ Feature branches are used when developing a new feature or enhancement which has
 
 During the lifespan of the feature development, the lead should watch the `master` branch (network tool or branch tool in GitHub) to see if there have been commits since the feature was branched. Any and all changes to `master` should be merged into the feature before merging back to `master`; this can be done at various times during the project or at the end, but time to handle merge conflicts should be accounted for.
 
-`&lt;tbd number>` represents the project to which Project Management will be tracked.
-
-
+`<tbd number>` represents the project to which Project Management will be tracked.
 
 *   Must branch from: `master`
 *   Must merge back into: `master`
-*   Branch naming convention: `feature-&lt;tbd number>`
+*   Branch naming convention: `feature-<tbd number>`
 
-##### 
-**Working with a feature branch**
+##### Working with a feature branch
 
 
 If the branch does not exist yet (check with the Lead), create the branch locally and then push to GitHub. A feature branch should always be 'publicly' available. That is, development should never exist in just one developer's local branch.
@@ -164,17 +161,13 @@ $ git checkout -b feature-id master                 // creates a local branch fo
 $ git push origin feature-id                        // makes the new feature remotely available
 ```
 
-
 Periodically, changes made to `master` (if any) should be merged back into your feature branch.
-
 
 ```
 $ git merge master                                  // merges changes from master into feature branch
 ```
 
-
 When development on the feature is complete, the lead (or engineer in charge) should merge changes into `master` and then make sure the remote branch is deleted.
-
 
 ```
 $ git checkout master                               // change to the master branch  
@@ -183,35 +176,26 @@ $ git push origin master                            // push merge changes
 $ git push origin :feature-id                       // deletes the remote branch
 ```
 
-
-
-#### 
-**Bug Branches**
+#### Bug Branches
 
 Bug branches differ from feature branches only semantically. Bug branches will be created when there is a bug on the live site that should be fixed and merged into the next deployment. For that reason, a bug branch typically will not last longer than one deployment cycle. Additionally, bug branches are used to explicitly track the difference between bug development and feature development. No matter when the bug branch will be finished, it will always be merged back into `master`.
 
 Although likelihood will be less, during the lifespan of the bug development, the lead should watch the `master` branch (network tool or branch tool in GitHub) to see if there have been commits since the bug was branched. Any and all changes to `master` should be merged into the bug before merging back to `master`; this can be done at various times during the project or at the end, but time to handle merge conflicts should be accounted for.
 
-`&lt;tbd number>` represents the Basecamp project to which Project Management will be tracked.
-
-
+`<tbd number>` represents the github.com Issue # to which Project Management will be tracked.
 
 *   Must branch from: `master`
 *   Must merge back into: `master`
-*   Branch naming convention: `bug-&lt;tbd number>`
+*   Branch naming convention: `bug-<tbd number>`
 
-##### 
-**Working with a bug branch**
-
+##### Working with a bug branch
 
 If the branch does not exist yet (check with the Lead), create the branch locally and then push to GitHub. A bug branch should always be 'publicly' available. That is, development should never exist in just one developer's local branch.
-
 
 ```
 $ git checkout -b bug-id master                     // creates a local branch for the new bug
 $ git push origin bug-id                            // makes the new bug remotely available
 ```
-
 
 Periodically, changes made to `master` (if any) should be merged back into your bug branch.
 
@@ -223,7 +207,6 @@ $ git merge master                                  // merges changes from maste
 
 When development on the bug is complete, [the Lead] should merge changes into `master` and then make sure the remote branch is deleted.
 
-
 ```
 $ git checkout master                               // change to the master branch  
 $ git merge --no-ff bug-id                          // makes sure to create a commit object during merge
@@ -233,8 +216,7 @@ $ git push origin :bug-id                           // deletes the remote branch
 
 
 
-#### 
-**Hotfix Branches**
+#### Hotfix Branches
 
 A hotfix branch comes from the need to act immediately upon an undesired state of a live production version. Additionally, because of the urgency, a hotfix is not required to be be pushed during a scheduled deployment. Due to these requirements, a hotfix branch is always branched from a tagged `stable` branch. This is done for two reasons:
 
@@ -243,29 +225,22 @@ A hotfix branch comes from the need to act immediately upon an undesired state o
 *   Development on the `master` branch can continue while the hotfix is being addressed.
 *   A tagged `stable` branch still represents what is in production. At the point in time where a hotfix is needed, there could have been multiple commits to `master` which would then no longer represent production.
 
-`&lt;tbd number>` represents the Basecamp project to which Project Management will be tracked.
-
-
+`<tbd number>` represents the Basecamp project to which Project Management will be tracked.
 
 *   Must branch from: tagged `stable`
 *   Must merge back into: `master` and `stable`
-*   Branch naming convention: `hotfix-&lt;tbd number>`
+*   Branch naming convention: `hotfix-<tbd number>`
 
-##### 
-**Working with a hotfix branch**
-
+##### Working with a hotfix branch
 
 If the branch does not exist yet (check with the Lead), create the branch locally and then push to GitHub. A hotfix branch should always be 'publicly' available. That is, development should never exist in just one developer's local branch.
-
 
 ```
 $ git checkout -b hotfix-id stable                  // creates a local branch for the new hotfix
 $ git push origin hotfix-id                         // makes the new hotfix remotely available
 ```
 
-
 When development on the hotfix is complete, [the Lead] should merge changes into `stable` and then update the tag.
-
 
 ```
 $ git checkout stable                               // change to the stable branch
@@ -274,9 +249,7 @@ $ git tag -a <tag>                                  // tags the fix
 $ git push origin stable --tags                     // push tag changes
 ```
 
-
 Merge changes into `master` so not to lose the hotfix and then delete the remote hotfix branch.
-
 
 ```
 $ git checkout master                               // change to the master branch
@@ -285,21 +258,17 @@ $ git push origin master                            // push merge changes
 $ git push origin :hotfix-id                        // deletes the remote branch
 ```
 
-
-
 # Deployment Summary
 
 Before doing any deployment, **make sure the .js and .css files are minified**.
 
 There are three sites that make up our deployment flow:
 
+1. Dev:         [https://cmedev.wpengine.com](https://cmedev.wpengine.com)
+2. Staging:     [https://cmestaging.wpengine.com](https://cmestaging.wpengine.com)
+3. Production:  [https://mediaengagement.org](https://mediaengagement.org)
 
-
-1. Dev: [https://cmedev.wpengine.com](https://cmedev.wpengine.com)
-2. Staging: [https://cmestaging.wpengine.com](https://cmestaging.wpengine.com)
-3. Production: cmengage: [https://mediaengagement.org](https://mediaengagement.org)
-
-If it is not [a hotfix](#heading=h.vhd3s4920ycf), the flow for a normal deployment is:
+If it is not [a hotfix](#hotfix-branches), the flow for a normal deployment is:
 
 
 
@@ -350,7 +319,7 @@ If it is not [a hotfix](#heading=h.vhd3s4920ycf), the flow for a normal deployme
 error: failed to push some refs to 'git@git.wpengine.com:production/cmengage.git'
 ```
 
-AT YOUR OWN RISK run a force push:
+> !!AT YOUR OWN RISK!! run a force push:
 
 ```
 $ git push -f production stable
