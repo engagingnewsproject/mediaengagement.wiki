@@ -353,7 +353,7 @@ error: failed to push some refs to 'git@git.wpengine.com:production/cmengage.git
 AT YOUR OWN RISK run a force push:
 
 ```
-git push -f production stable
+$ git push -f production stable
 ```
 
 # Workflow Diagram
