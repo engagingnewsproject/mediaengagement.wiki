@@ -1,7 +1,17 @@
 Direct links: **[Branching](#branching) | [Deployment Summary](#deployment-summary) | [Workflow Diagram](#workflow-diagram)**
 
-## **Quick Working Guide**
+Important things to remember:
 
+* ### Make sure you are always pulling from master.
+
+* ### Thorough testing after big changes. Deploy in a more piecemeal manner
+
+* ### Only one person to push to the production.
+
+***
+
+
+## **Quick Working Guide**
 
 ### 1. When you take on a task:
 
