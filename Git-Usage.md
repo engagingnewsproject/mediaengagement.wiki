@@ -1,4 +1,4 @@
-Direct links: **[Branching](#branching) | [Deployment Summary](#deployment-summary) | [Workflow Diagram](#workflow-diagram)**
+Direct links: **[Branching](#branching) | [Deployment Summary](#deployment-summary) | [Workflow Diagram](#workflow-diagram) | [Help](#help)**
 
 Important things to remember:
 
@@ -338,3 +338,10 @@ $ git push -f production stable
 # Workflow Diagram
 
 ![Workflow Diagram](https://i.ibb.co/WP5xNFt/687474703a2f2f662e636c2e6c792f6974656d732f3369315a336e3154316b3339327231413351306d2f676974666c6f772d6d6f64656c2e3030312e706e67.png)
+
+# Help
+
+1. ### [Creating an issue on GitHub Video](https://streamja.com/noaGB)
+![Creating an issue on GitHub](https://i.ibb.co/gtVKNdX/Screen-Shot-2020-06-22-at-12-55-19-PM.png)
+
+2. ### [Mastering Markdown](https://guides.github.com/features/mastering-markdown/)
