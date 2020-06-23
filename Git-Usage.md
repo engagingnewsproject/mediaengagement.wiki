@@ -8,6 +8,8 @@ Important things to remember:
 
 * ### Only one person to push to the production.
 
+After changes have been pushed to the [Staging Site](https://cmestaging.wpengine.com/) send a link to Kat for review.
+
 ***
 
 
