@@ -1,3 +1,5 @@
-Welcome to the enp-platform wiki!
+Welcome to the `enp-platform` wiki!
 
-Check out the pages to the right ->
+Here we document everything there is to know about development on `enp-platform`.
+
+### *Check out the pages to dive in ->*
