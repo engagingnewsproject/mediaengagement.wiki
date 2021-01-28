@@ -10,7 +10,7 @@
 
 [Important Git Info](https://github.com/engagingnewsproject/enp-platform/wiki/Issue-Tracking-and-Git-Usage)
 
-[Git Quick Guide](https://github.com/engagingnewsproject/enp-platform/wiki/Issue-Tracking-and-Git-Usage/_edit#quick-working-guide)
+[Git Quick Guide](https://github.com/engagingnewsproject/enp-platform/wiki/Issue-Tracking-and-Git-Usage)
 
 ## Info
 
