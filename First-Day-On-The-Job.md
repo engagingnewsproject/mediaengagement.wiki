@@ -7,4 +7,6 @@ If you haven't worked with WordPress before, I encourage you to traverse the adm
 
 When it comes to the code, you'll be working under the engage directory `~/Local Sites/mediaengagementorg/app/public/wp-content/themes/engage`. It will take some time to get used to the structure and knowing where in the code you need to access for your project. To help get you going in the right direction, if the change you're making is to the front-end you'll want to look inside the templates folder and scss under assets. Backend logic and querying happen inside of PHP files, the src folder has a lot of it, but there are some lose PHP files out and about. 
 
+- [Learn more about the Engage Theme Structure](https://github.com/engagingnewsproject/enp-platform/wiki/Coding-and-Workflow#engage-structure).
+
 It might be a little overwhelming at first, but after a couple of weeks, things will begin to make sense. You'll be on your way to making big changes in no time. Don't hesitate to ask for help from each other if you get stuck. Welcome to the CME team!
