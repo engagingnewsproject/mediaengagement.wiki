@@ -116,7 +116,22 @@ This helps keep specificity low and helps you organize your code. Google it to f
 3. `.article--research` or `.article__title--red` is the modifier of the element/block. Use `--` to do this.
 4. Don't bother doing more than one element, even if it is technically built that way. For example, `.article__title__link` would technically be used for this structure `<article><h1><a></a></h1></article>`, but it's really annoying and doesn't benefit that much. Just give it a unique element name like `.article__title-link`.
 
+# Engage Structure
 
+### Timber & Twig
+
+Engage is based on the [Timber Framework](https://upstatement.com/timber/) using the [Twig templating engine](https://twig.symfony.com/). Explore the links below to learn more.
+
+- [Timber Documentation](http://timber.github.io/timber/#getting-started)
+- [Timber Learning Guides](https://code.tutsplus.com/series/kick-start-wordpress-development-with-twig--cms-974)
+- [Twig Documentation](https://twig.symfony.com/doc/3.x/)
+
+### CSS via SCSS
+
+Engage CSS is compiled with [SCSS](https://sass-lang.com/). 
+
+- When you start up your dev environment with `npm run watch` changes to SCSS files located in the `assets/scss` directory are compiled (via the `assets/scss/app.scss` file) to `engage/dist/css/app.css`. 
+- When running `npm run production` at the end of your development session `engage/dist/css/app.css` is minified for the production environment. 
 
 # Working on tasks
 
