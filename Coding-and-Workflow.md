@@ -83,7 +83,9 @@ They're the foundation of how to build things in WordPress. The very, very basic
 
 You'll use this A LOT. It's very powerful and you can access whatever posts you want by building the right query. You shouldn't ever really need to write your own SQL query to get what you need. `WP_Query()` can likely do what you want.
 
+#### Plugins
 
+Only make edits on the Engage theme. Wordpress core and plugin files should not be edited/changed due to ongoing updates, as your edits will be overwritten. If you would like to make changes related to plugins do those from within the plugin’s admin settings inside the WordPress admin dashboard on your local install.
 
 
 # CSS
