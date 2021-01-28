@@ -85,7 +85,11 @@ You'll use this A LOT. It's very powerful and you can access whatever posts you 
 
 #### Plugins
 
-Only make edits on the Engage theme. Wordpress core and plugin files should not be edited/changed due to ongoing updates, as your edits will be overwritten. If you would like to make changes related to plugins do those from within the plugin’s admin settings inside the WordPress admin dashboard on your local install.
+Only make edits on the Engage theme & never use the Theme Editor. 
+
+![Never use the WP Theme Editor](https://i.ibb.co/WKg3z0F/Screen-Shot-2021-01-28-at-12-11-17-PM.png)
+
+Wordpress core and plugin files should not be edited/changed due to ongoing updates, as your edits will be overwritten. If you would like to make changes related to plugins do those from within the plugin’s admin settings inside the WordPress admin dashboard on your local install.
 
 
 # CSS
