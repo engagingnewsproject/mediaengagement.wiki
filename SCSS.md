@@ -1,6 +1,34 @@
 # SCSS Workflow
-## Mixins
+Since we use [mobile first](https://medium.com/@Vincentxia77/what-is-mobile-first-design-why-its-important-how-to-make-it-7d3cf2e29d00) design the first properties you call on an element will be for the mobile display. The same with [@supports](https://developer.mozilla.org/en-US/docs/Web/CSS/@supports) at-rule. For example:
+```
+.archive__content {
+  display; block;                    // for mobile we want the content to span the entire width so we set it to block.
+  @include media($tablet) {
+    display: grid;                   // for all screensizes larger than tablet we want a flex layout.
+    flex-flow: row wrap;
+    flex: 0 0 80%;                   // for tablets we want the sidebar to be next to the content so we allow it 20%.
+  }
+  @include media($laptop) {
+    flex: 0 0 85%;                   // for desktop screens we want the content to allow 15% (a bit less) for the sidebar.
+  }
+  @supports (display: grid) {        // at the end of our rule we add out styles for browsers that support grid layout.
+    grid-column: 1 / -1;
+    @include media($tablet) {
+      grid-column: 3 / -1;           // we can get real crafty and add the media query mixin inside of the @supports rule. 
+  }
+}
+```
+A simple breakdown:
+
+1. Styles for mobile and older browsers(aka fallback rules)
+2. Styles for larger screens
+3. `@supports` rules for supporting browsers.
+  a. Styles for mobile
+  b. Style for larger screens.
+
+# Mixins
 ### Media Queries
+See the `assets/scss/global/_mixins.scss` file.
 PHONES use:
 ```
 @include media($mobile) {
@@ -62,10 +90,6 @@ DESKTOP use:
 ```
 outputs: 
 `@media (min-width: 1200px) {}`
-
-************************
-************************
-************************
 
 _TIP: if you add 'max' before the device name your media query will output a 'max-width:' up to the number right below the 'min-width:' values above._
 
