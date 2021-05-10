@@ -34,11 +34,12 @@ As a general rule try to use the mixins and variables as much as you can. This w
 # Mixins In Depth
 ### Media Queries
 See the `assets/scss/global/_mixins.scss` file.
-PHONES use:
+
+For **PHONES** use:
 ```
 @include media($mobile) {
   .home-section {
-    background-color: red;
+    margin: $spacer;
   }
 }
 ```
@@ -46,50 +47,46 @@ this outputs:
 ```
 @media (min-width: 400px) {
   .home-section {
-    background-color: red;
+    margin: 1.6rem;
   }
 }
 ```
 _TIP: you should generally not have to use the `$mobile` mixin because we use [mobile first](https://medium.com/@Vincentxia77/what-is-mobile-first-design-why-its-important-how-to-make-it-7d3cf2e29d00) design so the first properties you call on an element will be for the mobile display._
 
-PHABLETS use:
+For **PHABLETS** use:
 ```
 @include media($phablet) {
-  .home-section {
-    background-color: red;
+  .selector {
   }
 }
 ```
 outputs: 
 `@media (min-width: 600px) {}`
 
-TABLETS use:
+For **TABLETS** use:
 ```
 @include media($tablet) {
-  .home-section {
-    background-color: red;
+  .selector {
   }
 }
 ```
 - outputs:
 `@media (min-width: 800px) {}`
 
-LAPTOPS use:
+For **LAPTOPS** use:
 ```
 @include media($laptop) {
-  .home-section {
-    background-color: red;
+  .selector {
   }
 }
 ```
 outputs: 
 `@media (min-width: 1000px) {}`
 
-DESKTOP use:
+For **DESKTOP** use:
 ```
 @include media($desktop) {
-  .home-section {
-    background-color: red;
+  .selector {
   }
 }
 ```
@@ -101,16 +98,14 @@ _TIP: if you add 'max' before the device name your media query will output a 'ma
 For example:
 ```
 @include media('max', $desktop) {
-  .home-section {
-    background-color: red;
+  .selector {
   }
 }
 ```
 outputs:
 ```
 @media (max-width: 1199px) {
-  .home-section {
-    background-color: red;
+  .selector {
   }
 }
 ```
