@@ -20,4 +20,6 @@
 
 [Coding and Workflow](https://github.com/engagingnewsproject/enp-platform/wiki/Coding-and-Workflow)
 
+  - [Using SCSS](https://github.com/engagingnewsproject/enp-platform/wiki/SCSS)
+
 [Terminal Command Reference](https://github.com/engagingnewsproject/enp-platform/wiki/Terminal-Commands)
