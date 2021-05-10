@@ -28,7 +28,10 @@ A simple breakdown:
 2. Styles for larger screens
 3. `@supports` rules for supporting browsers. Within the `@supports` at-rules refer back to #1 (mobile first, then larger screens).
 
-# Mixins
+# Mixins & Variables
+As a general rule try to use the mixins and variables as much as you can. This will ensure design continuity and better code maintenance for future devs. A good example is the `$spacer` variable. If we always use this variable, or the other variants that apply (`$spacer-sm`, `$spacer-md`, `$spacer-lg` ext.) we can easily change them in one file. Same with mixins.
+
+# Mixins In Depth
 ### Media Queries
 See the `assets/scss/global/_mixins.scss` file.
 PHONES use:
