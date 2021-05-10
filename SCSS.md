@@ -22,9 +22,7 @@ A simple breakdown:
 
 1. Styles for mobile and older browsers(aka fallback rules)
 2. Styles for larger screens
-3. `@supports` rules for supporting browsers.
-  a. Styles for mobile
-  b. Style for larger screens.
+3. `@supports` rules for supporting browsers. Within the `@supports` at-rules refer back to #1 (mobile first, then larger screens).
 
 # Mixins
 ### Media Queries
