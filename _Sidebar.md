@@ -23,3 +23,5 @@
   - [Using SCSS](https://github.com/engagingnewsproject/enp-platform/wiki/SCSS)
 
 [Terminal Command Reference](https://github.com/engagingnewsproject/enp-platform/wiki/Terminal-Commands)
+
+[SSH Commands](https://github.com/engagingnewsproject/enp-platform/wiki/SSH-Commands)
