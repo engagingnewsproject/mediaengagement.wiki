@@ -316,6 +316,9 @@ If it is not [a hotfix](#hotfix-branches), the flow for a normal deployment is:
     $ git push production stable               // push stable to production
     ```
 
+5. Login to WP Engine and clear all caches
+
+![WP Engine Clear all caches](https://i.ibb.co/dQY3vR6/Screen-Shot-2021-06-22-at-9-33-49-AM.png)
 
 
 ### 
