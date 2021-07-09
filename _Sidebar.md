@@ -25,3 +25,5 @@
 [Terminal Command Reference](https://github.com/engagingnewsproject/enp-platform/wiki/Terminal-Commands)
 
 [SSH Commands](https://github.com/engagingnewsproject/enp-platform/wiki/SSH-Commands)
+
+[WordPress Images](https://github.com/engagingnewsproject/enp-platform/wiki/WordPress-Images)
