@@ -1,29 +1,31 @@
-## Set Up
+# Set Up
 
-[First Day on the Job](https://github.com/engagingnewsproject/enp-platform/wiki/First-Day-On-The-Job)
+- [First Day on the Job](https://github.com/engagingnewsproject/enp-platform/wiki/First-Day-On-The-Job)
 
-[Environment Setup](https://github.com/engagingnewsproject/enp-platform#installing)
+- [Environment Setup](https://github.com/engagingnewsproject/enp-platform#installing)
 
-[`npm` Commands](https://github.com/engagingnewsproject/enp-platform/wiki/npm-Commands)
+- [`npm` Commands](https://github.com/engagingnewsproject/enp-platform/wiki/npm-Commands)
 
-## Using Git
+# Using Git
 
-[Important Git Info](https://github.com/engagingnewsproject/enp-platform/wiki/Issue-Tracking-and-Git-Usage)
+- [Important Git Info](https://github.com/engagingnewsproject/enp-platform/wiki/Issue-Tracking-and-Git-Usage)
 
-[Branching](https://github.com/engagingnewsproject/enp-platform/wiki/Issue-Tracking-and-Git-Usage#branching)
+- [Branching](https://github.com/engagingnewsproject/enp-platform/wiki/Issue-Tracking-and-Git-Usage#branching)
 
-[Deployment](https://github.com/engagingnewsproject/enp-platform/wiki/Issue-Tracking-and-Git-Usage#deployment-summary)
+- [Deployment](https://github.com/engagingnewsproject/enp-platform/wiki/Issue-Tracking-and-Git-Usage#deployment-summary)
 
-[Workflow](https://github.com/engagingnewsproject/enp-platform/wiki/Issue-Tracking-and-Git-Usage#workflow-diagram)
+- [Workflow](https://github.com/engagingnewsproject/enp-platform/wiki/Issue-Tracking-and-Git-Usage#workflow-diagram)
 
-## Info
+# Info
 
-[Coding and Workflow](https://github.com/engagingnewsproject/enp-platform/wiki/Coding-and-Workflow)
+- [Coding and Workflow](https://github.com/engagingnewsproject/enp-platform/wiki/Coding-and-Workflow)
 
   - [Using SCSS](https://github.com/engagingnewsproject/enp-platform/wiki/SCSS)
 
-[Terminal Command Reference](https://github.com/engagingnewsproject/enp-platform/wiki/Terminal-Commands)
+- [Terminal Command Reference](https://github.com/engagingnewsproject/enp-platform/wiki/Terminal-Commands)
 
-[SSH Commands](https://github.com/engagingnewsproject/enp-platform/wiki/SSH-Commands)
+- [SSH Commands](https://github.com/engagingnewsproject/enp-platform/wiki/SSH-Commands)
 
-[WordPress Images](https://github.com/engagingnewsproject/enp-platform/wiki/WordPress-Images)
+- [WordPress Images](https://github.com/engagingnewsproject/enp-platform/wiki/WordPress-Images)
+
+- [WordPress Plugins](https://github.com/engagingnewsproject/enp-platform/wiki/WordPress-Plugins)
