@@ -28,4 +28,8 @@
 
 - [WordPress Images](https://github.com/engagingnewsproject/enp-platform/wiki/WordPress-Images)
 
-- [WordPress Plugins](https://github.com/engagingnewsproject/enp-platform/wiki/WordPress-Plugins)
+- [WordPress](https://github.com/engagingnewsproject/enp-platform/wiki/WordPress)
+
+  - [Images](https://github.com/engagingnewsproject/enp-platform/wiki/WordPress#images)
+
+  - [Rank Math (SEO)](https://github.com/engagingnewsproject/enp-platform/wiki/WordPress#rank-math)
