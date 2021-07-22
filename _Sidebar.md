@@ -26,8 +26,6 @@
 
 - [SSH Commands](https://github.com/engagingnewsproject/enp-platform/wiki/SSH-Commands)
 
-- [WordPress Images](https://github.com/engagingnewsproject/enp-platform/wiki/WordPress-Images)
-
 - [WordPress](https://github.com/engagingnewsproject/enp-platform/wiki/WordPress)
 
   - [Images](https://github.com/engagingnewsproject/enp-platform/wiki/WordPress#images)
