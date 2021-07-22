@@ -24,6 +24,7 @@ Simple interface for adding new publications to the publications page:
 
 Important links:
 
+- Use [Google Trends](https://trends.google.com/trends/) to explore the keyword's search ranking.
 - [Choosing Focus Keywords](https://rankmath.com/kb/score-100-in-tests/#first-step-choosing-focus-keywords)
 - [Understanding Rank Math Color Codes](https://rankmath.com/kb/score-100-in-tests/#making-sense-of-rank-math-s-recommendations-the-color-codes)
 - [Focus Keyword in the Meta Description](https://rankmath.com/kb/score-100-in-tests/#focus-keyword-in-the-meta-description-primary-focus-keyword-only)
