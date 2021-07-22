@@ -16,7 +16,7 @@
 
 - [Workflow](https://github.com/engagingnewsproject/enp-platform/wiki/Issue-Tracking-and-Git-Usage#workflow-diagram)
 
-# Info
+# Coding
 
 - [Coding and Workflow](https://github.com/engagingnewsproject/enp-platform/wiki/Coding-and-Workflow)
 
@@ -26,8 +26,10 @@
 
 - [SSH Commands](https://github.com/engagingnewsproject/enp-platform/wiki/SSH-Commands)
 
-- [WordPress](https://github.com/engagingnewsproject/enp-platform/wiki/WordPress)
+# [WordPress](https://github.com/engagingnewsproject/enp-platform/wiki/WordPress)
 
   - [Images](https://github.com/engagingnewsproject/enp-platform/wiki/WordPress#images)
+
+  - [Editing](https://github.com/engagingnewsproject/enp-platform/wiki/WordPress#editing)
 
   - [Rank Math (SEO)](https://github.com/engagingnewsproject/enp-platform/wiki/WordPress#rank-math)
