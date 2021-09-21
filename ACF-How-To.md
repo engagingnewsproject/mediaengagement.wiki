@@ -20,4 +20,6 @@ You will then have access to the field names, which you can copy and search the 
 
 > [Repeater docs](https://www.advancedcustomfields.com/resources/repeater/)
 
+> [Timber Repeater field docs](https://timber.github.io/docs/guides/acf-cookbook/#repeater-field)
+
 The best way to make it easy for editors to replicate a section on the site is to use the Advanced Custom Fields(custom fields) _Repeater field_ (custom fields _Flexible Content_ is another "repeatable" block).
