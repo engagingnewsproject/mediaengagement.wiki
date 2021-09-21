@@ -1,6 +1,12 @@
-## Find your fields and repo file
+# ACF How To
 
-> [Open video walkthrough](https://streamja.com/AKZ09)
+## Links
+
+> [ACF Docs](https://www.advancedcustomfields.com/resources/)
+
+> [Timber ACF Cookbook](https://timber.github.io/docs/guides/acf-cookbook/)
+
+## Find your fields and repo template file. [video walkthrough](https://streamja.com/AKZ09)
 
 When working on an existing page the best way to find the fields associated with that page is to 
 1) visit the page, 
@@ -11,5 +17,7 @@ When working on an existing page the best way to find the fields associated with
 You will then have access to the field names, which you can copy and search the repo code to find the associated template.
 
 ## Repeater field
+
+> [Repeater docs](https://www.advancedcustomfields.com/resources/repeater/)
 
 The best way to make it easy for editors to replicate a section on the site is to use the Advanced Custom Fields(custom fields) _Repeater field_ (custom fields _Flexible Content_ is another "repeatable" block).
