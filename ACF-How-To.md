@@ -1,6 +1,6 @@
-### > [Open video walkthrough](https://streamja.com/AKZ09)
+## Find your fields and repo file
 
-The best way to make it easy for editors to replicate a section on the site is to use the Advanced Custom Fields(custom fields) _Repeater field_ (custom fields _Flexible Content_ is another "repeatable" block).
+> [Open video walkthrough](https://streamja.com/AKZ09)
 
 When working on an existing page the best way to find the fields associated with that page is to 
 1) visit the page, 
@@ -9,3 +9,7 @@ When working on an existing page the best way to find the fields associated with
 ![Edit custom fields](https://i.ibb.co/wgWSkyN/Screen-Shot-2021-09-21-at-8-43-35-AM.png)
 
 You will then have access to the field names, which you can copy and search the repo code to find the associated template.
+
+## Repeater field
+
+The best way to make it easy for editors to replicate a section on the site is to use the Advanced Custom Fields(custom fields) _Repeater field_ (custom fields _Flexible Content_ is another "repeatable" block).
