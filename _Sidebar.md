@@ -34,4 +34,4 @@
 
   - [Editing](https://github.com/engagingnewsproject/enp-platform/wiki/WordPress#editing)
 
-  - [Rank Math (SEO)](https://github.com/engagingnewsproject/enp-platform/wiki/WordPress#rank-math)
+  - [Plugins](https://github.com/engagingnewsproject/enp-platform/wiki/WordPress#plugins-1)
