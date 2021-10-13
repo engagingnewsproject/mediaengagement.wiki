@@ -221,6 +221,8 @@ outputs:
 
 ## Engage Structure
 
+### VIDEO: [Finding a template file](https://drive.google.com/file/d/1grUKaQCQELhGl8spyl9MU63Y7TZmA0_z/view?usp=sharing)
+
 ### Timber & Twig
 
 Engage is based on the [Timber Framework](https://upstatement.com/timber/) using the [Twig templating engine](https://twig.symfony.com/). Explore the links below to learn more.
