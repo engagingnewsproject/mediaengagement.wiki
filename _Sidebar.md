@@ -6,9 +6,7 @@
 
 - [`npm` Commands](https://github.com/engagingnewsproject/enp-platform/wiki/npm-Commands)
 
-# Using Git
-
-- [Important Git Info](https://github.com/engagingnewsproject/enp-platform/wiki/Issue-Tracking-and-Git-Usage)
+# [Using Git](https://github.com/engagingnewsproject/enp-platform/wiki/Issue-Tracking-and-Git-Usage)
 
 - [Branching](https://github.com/engagingnewsproject/enp-platform/wiki/Issue-Tracking-and-Git-Usage#branching)
 
@@ -16,13 +14,11 @@
 
 - [Workflow](https://github.com/engagingnewsproject/enp-platform/wiki/Issue-Tracking-and-Git-Usage#workflow-diagram)
 
-# Coding
+# [Coding](https://github.com/engagingnewsproject/enp-platform/wiki/Coding-and-Workflow)
 
-- [Coding and Workflow](https://github.com/engagingnewsproject/enp-platform/wiki/Coding-and-Workflow)
+- [Using SCSS](https://github.com/engagingnewsproject/enp-platform/wiki/SCSS)
 
-  - [Using SCSS](https://github.com/engagingnewsproject/enp-platform/wiki/SCSS)
-
-  - [ACF How To](https://github.com/engagingnewsproject/enp-platform/wiki/ACF-How-To)
+- [ACF How To](https://github.com/engagingnewsproject/enp-platform/wiki/ACF-How-To)
 
 - [Terminal Command Reference](https://github.com/engagingnewsproject/enp-platform/wiki/Terminal-Commands)
 
