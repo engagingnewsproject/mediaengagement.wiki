@@ -16,7 +16,7 @@
 
 # [Coding](https://github.com/engagingnewsproject/enp-platform/wiki/Coding-and-Workflow)
 
-- [Using SCSS](https://github.com/engagingnewsproject/enp-platform/wiki/SCSS)
+- [SCSS](https://github.com/engagingnewsproject/enp-platform/wiki/Coding-and-Workflow#css-via-scss)
 
 - [ACF How To](https://github.com/engagingnewsproject/enp-platform/wiki/ACF-How-To)
 
