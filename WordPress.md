@@ -1,3 +1,23 @@
+#### Learn about WordPress hooks and filters
+
+They're the foundation of how to build things in WordPress. The very, very basic idea is: 
+- Hooks are used when you want something to happen at a certain time. Like, when a post is saved, do this unrelated thing.
+- Filters are used when you want to change the data that gets used. Like, when a post is saved, change it to all caps or whatever...
+
+
+#### Learn about [WP_Query()](https://developer.wordpress.org/reference/classes/wp_query/)
+
+You'll use this A LOT. It's very powerful and you can access whatever posts you want by building the right query. You shouldn't ever really need to write your own SQL query to get what you need. `WP_Query()` can likely do what you want.
+
+#### Plugins
+
+Only make edits on the Engage theme & never use the Theme Editor. 
+
+![Never use the WP Theme Editor](https://i.ibb.co/WKg3z0F/Screen-Shot-2021-01-28-at-12-11-17-PM.png)
+
+Wordpress core and plugin files should not be edited/changed due to ongoing updates, as your edits will be overwritten. If you would like to make changes related to plugins do those from within the plugin’s admin settings inside the WordPress admin dashboard on your local install.
+
+
 # Images
 
 When small images are resized to make them larger, it is very noticeable and the larger they become, the more blurred they are. It is a serious problem. Upload an image that is too small for your website and the result will be blurred images.
