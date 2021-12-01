@@ -6,6 +6,8 @@
 
 - [`npm` Commands](https://github.com/engagingnewsproject/enp-platform/wiki/npm-Commands)
 
+- [Resources](https://github.com/engagingnewsproject/enp-platform/wiki/Issue-Tracking-and-Git-Usage#resources)
+
 # [Using Git](https://github.com/engagingnewsproject/enp-platform/wiki/Issue-Tracking-and-Git-Usage)
 
 - [Branching](https://github.com/engagingnewsproject/enp-platform/wiki/Issue-Tracking-and-Git-Usage#branching)
