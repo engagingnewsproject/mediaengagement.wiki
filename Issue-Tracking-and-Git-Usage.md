@@ -356,4 +356,4 @@ $ git push -f production stable
 
 - [Advanced Custom Fields Docs](https://www.advancedcustomfields.com/resources/)
 
-- [SASS/SCSS Docs](https://sass-lang.com/documentation)
+- [SASS/SCSS Basics](https://sass-lang.com/guide)
