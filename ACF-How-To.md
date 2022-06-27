@@ -20,15 +20,13 @@ Once you are done on your local dev site, you will need to export your new ACF's
 4) Import the file you exported from your Local Dev site.
 5) Repeat steps 1-4 for the Staging and Production sites.
 
-The best way to make it easy for editors to replicate a section on the site is to use the Advanced Custom Fields(custom fields) _Repeater field_
-
 ## Links
 
 > [ACF Docs](https://www.advancedcustomfields.com/resources/)
 
 > [Timber ACF Cookbook](https://timber.github.io/docs/guides/acf-cookbook/)
 
-> [Repeater docs](https://www.advancedcustomfields.com/resources/repeater/)
+> [Repeater docs](https://www.advancedcustomfields.com/resources/repeater/) (The best way to make it easy for editors to replicate a section on the site is to use the Advanced Custom Fields(custom fields) _Repeater field_)
 
 > _[Flexible Content](https://www.advancedcustomfields.com/resources/flexible-content/) is another "repeatable" block_
 
