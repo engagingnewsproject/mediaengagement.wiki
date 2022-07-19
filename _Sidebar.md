@@ -12,7 +12,7 @@
 
 - [Branching](https://github.com/engagingnewsproject/enp-platform/wiki/Issue-Tracking-and-Git-Usage#branching)
 
-- [Deployment](https://github.com/engagingnewsproject/enp-platform/wiki/Issue-Tracking-and-Git-Usage#deployment-summary)
+- [Deployment](https://github.com/engagingnewsproject/enp-platform/wiki/Issue-Tracking-and-Git-Usage/#deployment-summary)
 
 - [Workflow](https://github.com/engagingnewsproject/enp-platform/wiki/Issue-Tracking-and-Git-Usage#workflow-diagram)
 
