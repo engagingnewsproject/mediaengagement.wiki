@@ -9,7 +9,7 @@ They're the foundation of how to build things in WordPress. The very, very basic
 
 You'll use this A LOT. It's very powerful and you can access whatever posts you want by building the right query. You shouldn't ever really need to write your own SQL query to get what you need. `WP_Query()` can likely do what you want.
 
-#### Plugins
+# Plugins
 
 Only make edits on the Engage theme & never use the Theme Editor. 
 
@@ -36,7 +36,11 @@ Simple interface for adding new publications to the publications page:
 3. Delete a publication.
 4. Add a publication in between.
 
-# Plugins
+# ENP Registration Plugin
+
+### WordPress registration email edit
+
+See the [enp-custom-registration](https://github.com/engagingnewsproject/enp-custom-registration) repo/plugin.
 
 ## Rank Math
 
