@@ -1,4 +1,4 @@
-#### Learn about WordPress hooks and filters
+# WordPress hooks and filters
 
 They're the foundation of how to build things in WordPress. The very, very basic idea is: 
 - Hooks are used when you want something to happen at a certain time. Like, when a post is saved, do this unrelated thing.
@@ -8,15 +8,6 @@ They're the foundation of how to build things in WordPress. The very, very basic
 #### Learn about [WP_Query()](https://developer.wordpress.org/reference/classes/wp_query/)
 
 You'll use this A LOT. It's very powerful and you can access whatever posts you want by building the right query. You shouldn't ever really need to write your own SQL query to get what you need. `WP_Query()` can likely do what you want.
-
-# Plugins
-
-Only make edits on the Engage theme & never use the Theme Editor. 
-
-![Never use the WP Theme Editor](https://i.ibb.co/WKg3z0F/Screen-Shot-2021-01-28-at-12-11-17-PM.png)
-
-Wordpress core and plugin files should not be edited/changed due to ongoing updates, as your edits will be overwritten. If you would like to make changes related to plugins do those from within the plugin’s admin settings inside the WordPress admin dashboard on your local install.
-
 
 # Images
 
@@ -36,7 +27,15 @@ Simple interface for adding new publications to the publications page:
 3. Delete a publication.
 4. Add a publication in between.
 
-# ENP Registration Plugin
+# Plugins
+
+Only make edits on the Engage theme & never use the Theme Editor. 
+
+![Never use the WP Theme Editor](https://i.ibb.co/WKg3z0F/Screen-Shot-2021-01-28-at-12-11-17-PM.png)
+
+Wordpress core and plugin files should not be edited/changed due to ongoing updates, as your edits will be overwritten. If you would like to make changes related to plugins do those from within the plugin’s admin settings inside the WordPress admin dashboard on your local install.
+
+## ENP Registration Plugin
 
 ### WordPress registration email edit
 
