@@ -453,6 +453,17 @@ When you are done developing make sure to run:
  
 `git push staging master`
 
+## SSH commands
+
+Connect to site (_replace_ `environment` _with site name._):
+
+`$ ssh -i ~/.ssh/wpengine_rsa -o IdentitiesOnly=yes environment@environment.ssh.wpengine.net`
+
+
+Get directory sizes:
+
+`$ du -h --max-depth 1` 
+
 # Coding and Workflow
 
 A collection of general tips and rules of thumb when coding and building a project.
