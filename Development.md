@@ -13,7 +13,7 @@ When it comes to the code, you'll be working under the engage directory `~/Local
 
 It might be a little overwhelming at first, but after a couple of weeks, things will begin to make sense. You'll be on your way to making big changes in no time. Don't hesitate to ask for help from each other if you get stuck. Welcome to the CME team!
 
-# Using `git`
+# Issue tracking & using Git
 
 Direct links: **[Branching](#branching) | [Deployment Summary](#deployment-summary) | [Workflow Diagram](#workflow-diagram) | [Help](#help)**
 
