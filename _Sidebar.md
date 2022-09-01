@@ -5,15 +5,15 @@
 
 > [`npm` Commands](https://github.com/engagingnewsproject/enp-platform/wiki/npm-Commands)
 
-> [Resources](https://github.com/engagingnewsproject/enp-platform/wiki/Issue-Tracking-and-Git-Usage#resources)
+> [Resources](https://github.com/engagingnewsproject/enp-platform/wiki/#resources)
 
 **Using Git**
 
-> [Branching](https://github.com/engagingnewsproject/enp-platform/wiki/Issue-Tracking-and-Git-Usage#branching)
+> [Branching](https://github.com/engagingnewsproject/enp-platform/wiki/Development#branching)
 
-> [Deployment](https://github.com/engagingnewsproject/enp-platform/wiki/Issue-Tracking-and-Git-Usage/#deployment-summary)
+> [Deployment](https://github.com/engagingnewsproject/enp-platform/wiki/Development#deployment-summary)
 
-> [Workflow](https://github.com/engagingnewsproject/enp-platform/wiki/Issue-Tracking-and-Git-Usage#workflow-diagram)
+> [Workflow](https://github.com/engagingnewsproject/enp-platform/wiki/Development#workflow-diagram)
 
 **Coding**
 
