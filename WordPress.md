@@ -41,7 +41,7 @@ Wordpress core and plugin files should not be edited/changed due to ongoing upda
 
 See the [enp-custom-registration](https://github.com/engagingnewsproject/enp-custom-registration) repo/plugin.
 
-## Rank Math
+## SEO / Rank Math
 
 ### Understanding Rank Math
 
