@@ -1,9 +1,7 @@
 **Set Up**
-> [First Day on the Job](https://github.com/engagingnewsproject/enp-platform/wiki/First-Day-On-The-Job)
+> [First Day on the Job](https://github.com/engagingnewsproject/enp-platform/wiki/Development#first-day-on-the-job)
 
-> [Environment Setup](https://github.com/engagingnewsproject/enp-platform#installing)
-
-> [`npm` Commands](https://github.com/engagingnewsproject/enp-platform/wiki/npm-Commands)
+> [`npm` Commands](https://github.com/engagingnewsproject/enp-platform/wiki/Developmentnpm-Commands)
 
 > [Resources](https://github.com/engagingnewsproject/enp-platform/wiki/#resources)
 
