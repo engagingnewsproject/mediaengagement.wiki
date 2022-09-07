@@ -11,7 +11,7 @@
 
 **Coding**
 
-> [[Terminal Command Reference](https://github.com/engagingnewsproject/enp-platform/wiki/Terminal-Commands](https://github.com/engagingnewsproject/enp-platform/wiki/Development#terminal-commands)
+> [Terminal Command Reference](https://github.com/engagingnewsproject/enp-platform/wiki/Development#terminal-commands)
 
 > [SCSS](https://github.com/engagingnewsproject/enp-platform/wiki/Development#css-via-scss)
 
