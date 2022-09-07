@@ -37,13 +37,13 @@ Wordpress core and plugin files should not be edited/changed due to ongoing upda
 
 ## ENP Registration Plugin
 
-### WordPress registration email edit
+WordPress registration email edit
 
 See the [enp-custom-registration](https://github.com/engagingnewsproject/enp-custom-registration) repo/plugin.
 
 ## SEO / Rank Math
 
-### Understanding Rank Math
+**Understanding Rank Math**
 
 Important links:
 
@@ -54,21 +54,24 @@ Important links:
 - [Focus Keyword in the URL](https://rankmath.com/kb/score-100-in-tests/#focus-keyword-in-the-url-primary-focus-keyword-only)
 - [Focus Keyword at the beginning of the content](https://rankmath.com/kb/score-100-in-tests/#focus-keyword-at-the-beginning-of-the-content)
 
-### SEO on Research pages
-#### 1. Add the focus keyword
+**SEO on Research pages**
+
+1. Add the focus keyword
+
   ![add the focus keyword here](https://user-images.githubusercontent.com/30611098/125837621-c8e3d7fc-0915-47bc-ab99-c2ceca544742.png)
 
-#### 2. Add meta description (with the focus keyword in copy)
+2. Add meta description (with the focus keyword in copy)
   ![meta-description-01](https://user-images.githubusercontent.com/30611098/125838079-a760f9ee-8512-4fe2-9b4b-c734910dc322.png)
   ![meta-description-02](https://user-images.githubusercontent.com/30611098/125838081-07fcea36-c79d-44de-a03c-056c899b9d16.png)
 
-#### 3. Add the focus keyword as alt text to Featured Image.
+3. Add the focus keyword as alt text to Featured Image.
   
 ![feat-image-01](https://user-images.githubusercontent.com/30611098/125838239-24de3647-d49f-4c2b-aa18-321c8fd5dd8d.png)
 ![feat-image-02](https://user-images.githubusercontent.com/30611098/125838665-5e621a82-98da-482f-b5cf-eedd3f8289ff.png)
 
 
-## Use the _Analytics_ & _SEO Analysis_  pages to dig into:
+**Use the _Analytics_ & _SEO Analysis_  pages to dig into:**
+
 - Top pages, posts and research to optimize.
 - Possible errors highlighted in red on the _SEO Analysis_ page
 
