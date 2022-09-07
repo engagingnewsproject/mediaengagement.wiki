@@ -5,7 +5,7 @@ They're the foundation of how to build things in WordPress. The very, very basic
 - Filters are used when you want to change the data that gets used. Like, when a post is saved, change it to all caps or whatever...
 
 
-#### Learn about [WP_Query()](https://developer.wordpress.org/reference/classes/wp_query/)
+**Learn about [WP_Query()](https://developer.wordpress.org/reference/classes/wp_query/)**
 
 You'll use this A LOT. It's very powerful and you can access whatever posts you want by building the right query. You shouldn't ever really need to write your own SQL query to get what you need. `WP_Query()` can likely do what you want.
 
