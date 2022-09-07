@@ -35,9 +35,9 @@
 
 > [Plugins](https://github.com/engagingnewsproject/enp-platform/wiki/WordPress#plugins-1)
 
-  > [ENP Registration Plugin](https://github.com/engagingnewsproject/enp-platform/wiki/WordPress#enp-registration-plugin)
+  * [ENP Registration Plugin](https://github.com/engagingnewsproject/enp-platform/wiki/WordPress#enp-registration-plugin)
 
-  > [SEO / Rank Math](https://github.com/engagingnewsproject/enp-platform/wiki/WordPress#seo--rank-math)
+  * [SEO / Rank Math](https://github.com/engagingnewsproject/enp-platform/wiki/WordPress#seo--rank-math)
 
 > [ACF How To](https://github.com/engagingnewsproject/enp-platform/wiki/Development#acf-how-to)
 
