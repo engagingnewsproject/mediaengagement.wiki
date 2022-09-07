@@ -19,9 +19,9 @@
 
 > [`npm` Commands](https://github.com/engagingnewsproject/enp-platform/wiki/Development#npm-commands)
 
-> [Resources](https://github.com/engagingnewsproject/enp-platform/wiki/#resources)
+> [Resources](https://github.com/engagingnewsproject/enp-platform/wiki/Development#links)
 
-> [SSH Commands](https://github.com/engagingnewsproject/enp-platform/wiki/SSH-Commands)
+> [SSH Commands](https://github.com/engagingnewsproject/enp-platform/wiki/Development#ssh-commands)
 
 **WordPress**
 
