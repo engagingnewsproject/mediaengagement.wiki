@@ -11,11 +11,11 @@
 
 **Coding**
 
-> [SCSS](https://github.com/engagingnewsproject/enp-platform/wiki/Coding-and-Workflow#css-via-scss)
+> [[Terminal Command Reference](https://github.com/engagingnewsproject/enp-platform/wiki/Terminal-Commands](https://github.com/engagingnewsproject/enp-platform/wiki/Development#terminal-commands)
 
-> [ACF How To](https://github.com/engagingnewsproject/enp-platform/wiki/ACF-How-To)
+> [SCSS](https://github.com/engagingnewsproject/enp-platform/wiki/Development#css-via-scss)
 
-> [Terminal Command Reference](https://github.com/engagingnewsproject/enp-platform/wiki/Terminal-Commands)
+> [ACF How To](https://github.com/engagingnewsproject/enp-platform/wiki/Development#acf-how-to)
 
 > [`npm` Commands](https://github.com/engagingnewsproject/enp-platform/wiki/Development#npm-commands)
 
