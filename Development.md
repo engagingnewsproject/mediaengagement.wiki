@@ -30,11 +30,9 @@ After changes have been pushed to the [Staging Site](https://cmestaging.wpengine
 ***
 
 
-## **Quick Working Guide**
+## Quick Working Guide
 
 ### 1. When you take on a task:
-
-
 
 1. Go to the applicable [Github repo](https://github.com/engagingnewsproject) and choose the issue to work on
 2. Assign this issue to yourself
@@ -80,10 +78,9 @@ $ git push origin your-branch-name                // pushes branch to github
 
 * It will either be merged or comments will be left so you can finish up the issue. Go ahead and repeat from #1 while you wait for the review.
 
-* For deployment flow, see the [Deployment Summary](https://github.com/engagingnewsproject/enp-platform/wiki/CME-%7C-Git-Usage/_edit#deployment-summary).
+* For deployment flow, see the [Deployment Summary](https://github.com/engagingnewsproject/enp-platform/wiki/Development#deployment-summary).
 
 # Branching
-
 
 #### 
 **Quick Legend**
@@ -137,8 +134,6 @@ $ git push origin your-branch-name                // pushes branch to github
 **Main Branches**
 
 The main repository will always hold two evergreen branches:
-
-
 
 *   `master`
 *   `stable`
@@ -337,9 +332,7 @@ If it is not [a hotfix](#hotfix-branches), the flow for a normal deployment is:
 
 ![WP Engine Clear all caches](https://i.ibb.co/dQY3vR6/Screen-Shot-2021-06-22-at-9-33-49-AM.png)
 
-
-### 
-**Troubleshooting**
+## Troubleshooting
 
 1. Merge conflicts: `$ git merge --abort    // aborts the merge`
 2. If the merge issue is in the .css or .js files, rebuild production assets:  `$ npm run production `then commit it with the merge if it works.
@@ -357,23 +350,9 @@ error: failed to push some refs to 'git@git.wpengine.com:production/cmengage.git
 $ git push -f production stable
 ```
 
-# Workflow Diagram
+## Workflow Diagram
 
 ![Workflow Diagram](https://i.ibb.co/WP5xNFt/687474703a2f2f662e636c2e6c792f6974656d732f3369315a336e3154316b3339327231413351306d2f676974666c6f772d6d6f64656c2e3030312e706e67.png)
-
-# Resources
-
-- [Creating an issue on GitHub (video)](https://streamja.com/noaGB)
-
-- [Mastering Markdown](https://guides.github.com/features/mastering-markdown/)
-
-- [Timber ACF Cookbook](https://timber.github.io/docs/guides/acf-cookbook/)
-
-- [Twig Docs](https://www.branchcms.com/learn/docs/developer/twig)
-
-- [Advanced Custom Fields Docs](https://www.advancedcustomfields.com/resources/)
-
-- [SASS/SCSS Basics](https://sass-lang.com/guide)
 
 # Command line
 
@@ -687,9 +666,9 @@ outputs:
 `@supports (display:grid){}` -- [Mozilla Documentation](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Conditional_Rules/Using_Feature_Queries#how_to_use_feature_queries_for_progressive_enhancement)
 
 
-## Engage Structure
+### Engage Structure
 
-### VIDEO: [Finding a template file](https://drive.google.com/file/d/1grUKaQCQELhGl8spyl9MU63Y7TZmA0_z/view?usp=sharing)
+#### VIDEO: [Finding a template file](https://drive.google.com/file/d/1grUKaQCQELhGl8spyl9MU63Y7TZmA0_z/view?usp=sharing)
 
 ### Timber & Twig
 
@@ -699,13 +678,13 @@ Engage is based on the [Timber Framework](https://upstatement.com/timber/) using
 - [Timber Learning Guides](https://code.tutsplus.com/series/kick-start-wordpress-development-with-twig--cms-974)
 - [Twig Documentation](https://twig.symfony.com/doc/3.x/)
 
-## Working on tasks
+#### Working on tasks
 
 Read through our [Issue Tracking and Git Usage](https://github.com/engagingnewsproject/enp-platform/wiki/Git-Usage) wiki for details.
 
-# ACF How To
+## ACF How To
 
-## 1) Find your fields and repo template file.
+#### 1) Find your fields and repo template file.
 
 When working on an existing page the best way to find the fields associated with that page is to 
 1) visit the page, 
@@ -715,7 +694,7 @@ When working on an existing page the best way to find the fields associated with
 
 You will then have access to the field names, which you can copy and search the repo code to find the associated template.
 
-## 2) Export/Import new fields
+#### 2) Export/Import new fields
 
 Once you are done on your local dev site, you will need to export your new ACF's for import on the Dev, Staging & Production site.
 
@@ -724,6 +703,22 @@ Once you are done on your local dev site, you will need to export your new ACF's
 3) Log in to the Dev site WP Admin dashboard and navigate to Custom Fields/Tools.
 4) Import the file you exported from your Local Dev site.
 5) Repeat steps 1-4 for the Staging and Production sites.
+
+# Extras
+
+## Resources
+
+- [Creating an issue on GitHub (video)](https://streamja.com/noaGB)
+
+- [Mastering Markdown](https://guides.github.com/features/mastering-markdown/)
+
+- [Timber ACF Cookbook](https://timber.github.io/docs/guides/acf-cookbook/)
+
+- [Twig Docs](https://www.branchcms.com/learn/docs/developer/twig)
+
+- [Advanced Custom Fields Docs](https://www.advancedcustomfields.com/resources/)
+
+- [SASS/SCSS Basics](https://sass-lang.com/guide)
 
 ## Links
 
