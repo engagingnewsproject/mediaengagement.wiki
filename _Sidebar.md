@@ -1,10 +1,6 @@
 **Set Up**
 > [First Day on the Job](https://github.com/engagingnewsproject/enp-platform/wiki/Development#first-day-on-the-job)
 
-> [`npm` Commands](https://github.com/engagingnewsproject/enp-platform/wiki/Developmentnpm-Commands)
-
-> [Resources](https://github.com/engagingnewsproject/enp-platform/wiki/#resources)
-
 **Using Git**
 
 > [Branching](https://github.com/engagingnewsproject/enp-platform/wiki/Development#branching)
@@ -20,6 +16,10 @@
 > [ACF How To](https://github.com/engagingnewsproject/enp-platform/wiki/ACF-How-To)
 
 > [Terminal Command Reference](https://github.com/engagingnewsproject/enp-platform/wiki/Terminal-Commands)
+
+> [`npm` Commands](https://github.com/engagingnewsproject/enp-platform/wiki/Development#npm-commands)
+
+> [Resources](https://github.com/engagingnewsproject/enp-platform/wiki/#resources)
 
 > [SSH Commands](https://github.com/engagingnewsproject/enp-platform/wiki/SSH-Commands)
 
