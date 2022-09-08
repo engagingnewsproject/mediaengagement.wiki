@@ -703,31 +703,3 @@ Once you are done on your local dev site, you will need to export your new ACF's
 3) Log in to the Dev site WP Admin dashboard and navigate to Custom Fields/Tools.
 4) Import the file you exported from your Local Dev site.
 5) Repeat steps 1-4 for the Staging and Production sites.
-
-# Extras
-
-## Resources
-
-- [Creating an issue on GitHub (video)](https://streamja.com/noaGB)
-
-- [Mastering Markdown](https://guides.github.com/features/mastering-markdown/)
-
-- [Timber ACF Cookbook](https://timber.github.io/docs/guides/acf-cookbook/)
-
-- [Twig Docs](https://www.branchcms.com/learn/docs/developer/twig)
-
-- [Advanced Custom Fields Docs](https://www.advancedcustomfields.com/resources/)
-
-- [SASS/SCSS Basics](https://sass-lang.com/guide)
-
-## Links
-
-> [ACF Docs](https://www.advancedcustomfields.com/resources/)
-
-> [Timber ACF Cookbook](https://timber.github.io/docs/guides/acf-cookbook/)
-
-> [Repeater docs](https://www.advancedcustomfields.com/resources/repeater/) (The best way to make it easy for editors to replicate a section on the site is to use the Advanced Custom Fields(custom fields) _Repeater field_)
-
-> _[Flexible Content](https://www.advancedcustomfields.com/resources/flexible-content/) is another "repeatable" block_
-
-> [Timber Repeater field docs](https://timber.github.io/docs/guides/acf-cookbook/#repeater-field)
