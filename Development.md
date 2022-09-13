@@ -438,6 +438,8 @@ Connect to site (_replace_ `environment` _with site name._):
 
 `$ ssh -i ~/.ssh/wpengine_rsa -o IdentitiesOnly=yes environment@environment.ssh.wpengine.net`
 
+Activate default WP theme:
+`wp theme activate twentytwentyone --skip-themes`
 
 Get directory sizes:
 
