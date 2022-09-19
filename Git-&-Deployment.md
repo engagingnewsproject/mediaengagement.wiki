@@ -1,4 +1,4 @@
-**[Quick Guide](#quick-working-guide) | [Branching](#branching) | [Deployment Summary](#deployment-summary) | [Troubleshooting](#git-troubleshooting) | [Workflow Diagram](#workflow-diagram) | [Commands](#command-line)**
+**[Branching](#branching) | [Deployment Summary](#deployment-summary) | [Troubleshooting](#git-troubleshooting) | [Workflow Diagram](#workflow-diagram) | [Commands](#command-line)**
 
 # Git usage
 
