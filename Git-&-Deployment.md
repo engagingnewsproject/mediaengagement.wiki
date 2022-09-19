@@ -66,7 +66,7 @@ After changes have been pushed to the [Staging Site](https://cmestaging.wpengine
 
 # Branching
 
-### Quick Legend
+**Quick Legend**
 
 <table>
   <tr>
@@ -111,7 +111,8 @@ After changes have been pushed to the [Staging Site](https://cmestaging.wpengine
   </tr>
 </table>
 
-### Main Branches
+**Main Branches**
+____
 
 The main repository will always hold two evergreen branches:
 
@@ -124,7 +125,8 @@ Consider `origin/stable` to always represent the latest code deployed to product
 
 When the source code in the `master` branch is stable and has been deployed, all of the changes will be merged into `stable` and tagged with a release number. _How this is done in detail will be discussed later._
 
-### Supporting Branches
+**Supporting Branches**
+___
 
 Supporting branches are used to aid parallel development between team members, ease tracking of features, and to assist in quickly fixing live production problems. Unlike the main branches, these branches always have a limited life time, since they will be removed eventually.
 
@@ -136,7 +138,8 @@ The different types of branches we may use are:
 
 Each of these branches have a specific purpose and are bound to strict rules as to which branches may be their originating branch and which branches must be their merge targets. Each branch and its usage is explained below.
 
-### Feature Branches
+**Feature Branches**
+___
 
 Feature branches are used when developing a new feature or enhancement which has the potential of a development lifespan longer than a single deployment. When starting development, the deployment in which this feature will be released may not be known. No matter when the feature branch will be finished, it will always be merged back into the master branch.
 
@@ -149,6 +152,7 @@ During the lifespan of the feature development, the lead should watch the `maste
 *   Branch naming convention: `feature-<tbd number>`
 
 *Working with a feature branch*
+___
 
 If the branch does not exist yet (check with the Lead), create the branch locally and then push to GitHub. A feature branch should always be 'publicly' available. That is, development should never exist in just one developer's local branch.
 
@@ -173,7 +177,8 @@ $ git push origin master                            // push merge changes
 $ git push origin :feature-id                       // deletes the remote branch
 ```
 
-### Bug Branches
+**Bug Branches**
+___
 
 Bug branches differ from feature branches only semantically. Bug branches will be created when there is a bug on the live site that should be fixed and merged into the next deployment. For that reason, a bug branch typically will not last longer than one deployment cycle. Additionally, bug branches are used to explicitly track the difference between bug development and feature development. No matter when the bug branch will be finished, it will always be merged back into `master`.
 
@@ -186,6 +191,7 @@ Although likelihood will be less, during the lifespan of the bug development, th
 *   Branch naming convention: `bug-<tbd number>`
 
 *Working with a bug branch*
+___
 
 If the branch does not exist yet (check with the Lead), create the branch locally and then push to GitHub. A bug branch should always be 'publicly' available. That is, development should never exist in just one developer's local branch.
 
@@ -211,7 +217,8 @@ $ git push origin master                            // push merge changes
 $ git push origin :bug-id                           // deletes the remote branch
 ```
 
-### Hotfix Branches
+**Hotfix Branches**
+___
 
 A hotfix branch comes from the need to act immediately upon an undesired state of a live production version. Additionally, because of the urgency, a hotfix is not required to be be pushed during a scheduled deployment. Due to these requirements, a hotfix branch is always branched from a tagged `stable` branch. This is done for two reasons:
 
@@ -225,6 +232,7 @@ A hotfix branch comes from the need to act immediately upon an undesired state o
 *   Branch naming convention: `hotfix-<tbd number>`
 
 *Working with a hotfix branch*
+___
 
 If the branch does not exist yet (check with the Lead), create the branch locally and then push to GitHub. A hotfix branch should always be 'publicly' available. That is, development should never exist in just one developer's local branch.
 
