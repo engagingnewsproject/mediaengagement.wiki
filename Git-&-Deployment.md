@@ -4,65 +4,65 @@
 
 Important things to remember:
 
-* ### Make sure you are always pulling from master.
+* Make sure you are always pulling from master.
 
-* ### Thorough testing after big changes. Deploy in a more piecemeal manner
+* Thorough testing after big changes. Deploy in a more piecemeal manner
 
-* ### Make sure you run `npm run production` after your development session is over (this command compiles & minifies the files for production)
+* Make sure you run `npm run production` after your development session is over (this command compiles & minifies the files for production)
 
-* ### Only one person to push to the production.
+* Only one person to push to the production.
 
 After changes have been pushed to the [Staging Site](https://cmestaging.wpengine.com/) send a link to Kat for review.
 
 # Quick Working Development Guide
 
-### 1. When you take on a task:
+1. When you take on a task:
 
 1. Go to the applicable [Github repo](https://github.com/engagingnewsproject) and choose the issue to work on
 2. Assign this issue to yourself
 
 
-### 2. Create your Git Branch
+2. Create your Git Branch
 
-##### a. If this is a critical hotfix that needs to get released immediately:
+    a. If this is a critical hotfix that needs to get released immediately:
 
-```
-$ git checkout -b hotfix-[hotfix-name] stable      // creates a local branch
-$ git push origin hotfix-[hotfix-name]             // makes the branch remotely available
-```
+    ```
+    $ git checkout -b hotfix-[hotfix-name] stable      // creates a local branch
+    $ git push origin hotfix-[hotfix-name]             // makes the branch remotely available
+    ```
 
-##### b. If this is a new feature/improvement:
+    b. If this is a new feature/improvement:
 
-```
-$ git checkout -b feature-[feature-name] master    // creates a local branch 
-$ git push origin feature-[feature-name]           // makes the branch remotely available
-```
+    ```
+    $ git checkout -b feature-[feature-name] master    // creates a local branch 
+    $ git push origin feature-[feature-name]           // makes the branch remotely available
+    ```
 
-##### c. If this is a non-critical bugfix:
+    c. If this is a non-critical bugfix:
 
-```
-$ git checkout -b bug-[bug-name] master           // creates a local branch
-$ git push origin bug-[bug-name]                  // makes the branch remotely available
-```
+    ```
+    $ git checkout -b bug-[bug-name] master           // creates a local branch
+    $ git push origin bug-[bug-name]                  // makes the branch remotely available
+    ```
 
-### 3. As work gets to stable stopping points or completion, push it to github:
+3. As work gets to stable stopping points or completion, push it to github:
 
-```
-$ git push origin your-branch-name                // pushes branch to github
-```
+    ```
+    $ git push origin your-branch-name                // pushes branch to github
+    ```
 
-### 4. When your code is ready to be reviewed:
+4. When your code is ready to be reviewed:
 
-* Go to your branch on github.com and create a new pull request to be merged into master (or stable if a hotfix).
+    * Go to your branch on github.com and create a new pull request to be merged into master (or stable if a hotfix).
 
-* Drop any implementation notes into the github.com Issue and link the pull request to the github.com Issue in the Issue right sidebar.
+    * Drop any implementation notes into the github.com Issue and link the pull request to the github.com Issue in the Issue right sidebar.
 
 
-### 5. After your code is reviewed:
+5. After your code is reviewed:
 
-* It will either be merged or comments will be left so you can finish up the issue. Go ahead and repeat from #1 while you wait for the review.
+    * It will either be merged or comments will be left so you can finish up the issue. Go ahead and repeat from #1 while you wait for the review.
 
-* For deployment flow, see the [Deployment Summary](https://github.com/engagingnewsproject/enp-platform/wiki/Development#deployment-summary).
+    * For deployment flow, see the [Deployment Summary](https://github.com/engagingnewsproject/enp-platform/wiki/Development#deployment-summary).
 
 # Branching
 
@@ -148,7 +148,7 @@ During the lifespan of the feature development, the lead should watch the `maste
 *   Must merge back into: `master`
 *   Branch naming convention: `feature-<tbd number>`
 
-### Working with a feature branch
+*Working with a feature branch*
 
 If the branch does not exist yet (check with the Lead), create the branch locally and then push to GitHub. A feature branch should always be 'publicly' available. That is, development should never exist in just one developer's local branch.
 
@@ -185,7 +185,7 @@ Although likelihood will be less, during the lifespan of the bug development, th
 *   Must merge back into: `master`
 *   Branch naming convention: `bug-<tbd number>`
 
-### Working with a bug branch
+*Working with a bug branch*
 
 If the branch does not exist yet (check with the Lead), create the branch locally and then push to GitHub. A bug branch should always be 'publicly' available. That is, development should never exist in just one developer's local branch.
 
@@ -224,7 +224,7 @@ A hotfix branch comes from the need to act immediately upon an undesired state o
 *   Must merge back into: `master` and `stable`
 *   Branch naming convention: `hotfix-<tbd number>`
 
-### Working with a hotfix branch
+*Working with a hotfix branch*
 
 If the branch does not exist yet (check with the Lead), create the branch locally and then push to GitHub. A hotfix branch should always be 'publicly' available. That is, development should never exist in just one developer's local branch.
 
@@ -276,11 +276,12 @@ If it is not [a hotfix](#hotfix-branches), the flow for a normal deployment is:
     $ git checkout stable                    // change to the stable branch
     $ git merge master                       // merge without the commit object so we can just tag the spot instead of having a separate commit. Kind of like an active, rolling release branch
     ```
-    > In terminal VIM enter `:wq` to write the current file and exit.
-    ```
-    $ git tag -a <tag> -m "<and message if you want or just the tag>"    // tags the fix
-    $ git push origin stable --tags           // push tag changes
 
+    > In terminal VIM enter `:wq` to write the current file and exit.
+
+    ```
+    $ git tag -a <tag> -m "<add a message if you want or just include the tag>"    // tags the fix
+    $ git push origin stable --tags                                                // push tag changes
     ```
 
 4. Push stable to staging for testing:
@@ -292,7 +293,7 @@ If it is not [a hotfix](#hotfix-branches), the flow for a normal deployment is:
 5. If all checks out well, push stable to production for the launch:
 
     ```
-    $ git push production stable               // push stable to production
+    $ git push production stable              // push stable to production
     ```
 
 6. Login to WP Engine and clear all caches
@@ -306,21 +307,30 @@ or clear the cache & reset file permissions per-site through the WordPress WP En
 
 # Git Troubleshooting
 
-1. Merge conflicts: `$ git merge --abort    // aborts the merge`
-2. If the merge issue is in the .css or .js files, rebuild production assets:  `$ npm run production `then commit it with the merge if it works.
-3. If someone updated something on the WP Engine codebase (like a wordpress update got run or a plugin added), it’ll throw an error when you try to push. You’ll need to pull from that source and resolve conflicts, if any.
+1. Merge conflicts: 
+
+    $ git merge --abort    // aborts the merge
+
+2. If the merge issue is in the .css or .js files, rebuild production assets:
+
+    $ npm run production
+
+if it works, commit the merge.
+
+3. If the WP Engine codebase differs from the GitHub repo (like a WordPress or plugin update), an error will show when you try to push. So you’ll need to pull from that source and resolve conflicts, if any.
+
 4. If you get a `failed to push some refs` error like this: 
 
-```
- ! [rejected]          stable -> stable (fetch first)
-error: failed to push some refs to 'git@git.wpengine.com:production/cmengage.git'
-```
+    ```
+    ! [rejected]          stable -> stable (fetch first)
+    error: failed to push some refs to 'git@git.wpengine.com:production/cmengage.git'
+    ```
 
-> !!AT YOUR OWN RISK!! run a force push:
+    > !!! AT YOUR OWN RISK!! run a force push:
 
-```
-$ git push -f production stable
-```
+    ```
+    $ git push -f production stable
+    ```
 
 # Workflow Diagram
 
@@ -328,78 +338,66 @@ $ git push -f production stable
 
 # Command line
 
-### `npm` commands
+`npm` commands
 
-Open the the project folder in your text editor. 
+To open a browser window with live reloading run: 
 
-Open terminal and run:
-- `npm run watch`
-  - this tells BrowserSync to open a new browser window with live reloading on file changes.
+    npm run watch
 
-When you are done developing make sure to run:
-- `npm run production`
-  - this will compile your code (minify CSS & JS) for the production server.
+When you are done, to compile your code & minify for the production server be sure to run:
 
-### Terminal commands
+    npm run production
 
-##### see where your local files are at
+___
+**Terminal commands**
+___
 
-`git status`
- 
-##### move to master branch
+See where your local files are at
 
-`git checkout master`
+    git status
  
-##### pull from master
+Move to master branch
 
-`git pull origin master`
+    git checkout master
  
-##### merge feature branch with master branch
+Pull from master
 
-`git merge feature-slider-mobile-fix`
+    git pull origin master
  
-##### attempt to push to dev master
+Merge feature branch with master branch
 
-`git push dev master`
+    git merge feature-slider-mobile-fix
  
-##### check your remote setup
+Push to dev master
 
-`git remote -v `
+    git push dev master
  
-##### add dev remote to your setup
+Check your remote setup
 
-`git remote add dev git@git.wpengine.com:production/cmedev.git`
+    git remote -v
  
-##### again, attempt to push to dev master
+Add dev remote to your setup
 
-`git push dev master`
+    git remote add dev git@git.wpengine.com:production/cmedev.git
  
-##### pull changes from master
+Pull changes from master
 
-`git pull`
+    git pull
  
-##### force push to dev master
+Force push to dev master
 
-`git push -f dev master`
+    git push -f dev master
+
+Add all files to commit
  
-`git add .`
+    git add .
+
+Set remote repository URL
  
-`git commit -m "remove files"`
+    git remote add staging git@git.wpengine.com:production/cmestaging.git
  
-`git push origin master`
+    git remote add production git@git.wpengine.com:production/cmengage.git
  
-`git push -f dev master`
+Confirm WP Engine connectivity
  
-`git remote add staging git@git.wpengine.com:production/cmestaging.git`
- 
-`git remote add production git@git.wpengine.com:production/cmengage.git`
- 
-`git remote -v`
- 
-`ssh git@git.wpengine.com info`
- 
-`git status`
- 
-`git checkout feature-slider-mobile-fix`
- 
-`git push staging master`
+    ssh git@git.wpengine.com info
