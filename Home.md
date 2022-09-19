@@ -1,11 +1,9 @@
 Welcome to the `enp-platform` wiki!
 
-**Contents**
-
-***
-
 **Set Up**
-> [First Day on the Job](https://github.com/engagingnewsproject/enp-platform/wiki/Development#first-day-on-the-job)
+___
+**[First Day on the Job](https://github.com/engagingnewsproject/enp-platform/wiki/Development#first-day-on-the-job) | [Coding](https://github.com/engagingnewsproject/enp-platform/wiki/Development#coding-and-workflow)**
+
 
 **Using Git**
 
