@@ -267,19 +267,20 @@ Engage is based on the [Timber Framework](https://upstatement.com/timber/) using
 
 Read through our [Issue Tracking and Git Usage](https://github.com/engagingnewsproject/enp-platform/wiki/Git-Usage) wiki for details.
 
-## ACF How To
+# ACF How To
 
-#### 1) Find your fields and repo template file.
+1) Find your fields and repo template file.
 
-When working on an existing page the best way to find the fields associated with that page is to 
-1) visit the page, 
-2) edit the page, 
-3) open the custom fields in a new tab with the gear icon in the fields header:
+    When working on an existing page the best way to find the fields associated with that page is to 
+    * visit the page, 
+    * edit the page, 
+    * open the custom fields in a new tab with the gear icon in the fields header:
+
 ![Edit custom fields](https://i.ibb.co/wgWSkyN/Screen-Shot-2021-09-21-at-8-43-35-AM.png)
 
 You will then have access to the field names, which you can copy and search the repo code to find the associated template.
 
-#### 2) Export/Import new fields
+2) Export/Import new fields
 
 Once you are done on your local dev site, you will need to export your new ACF's for import on the Dev, Staging & Production site.
 
@@ -288,3 +289,8 @@ Once you are done on your local dev site, you will need to export your new ACF's
 3) Log in to the Dev site WP Admin dashboard and navigate to Custom Fields/Tools.
 4) Import the file you exported from your Local Dev site.
 5) Repeat steps 1-4 for the Staging and Production sites.
+
+# Notes on Post Type Archive Queries
+Basically the whole site archive structure is powered by queries set in `src/Managers/Permalinks.php`. We've overridden the default queries so we can set our own queries with the verticals added in. There may be a better way to do this, but this way at least gets us a very specific way of modifying the query based on a pretty URL.
+
+To adjust a query, you'll need to add/modify the query in `src/Managers/Permalinks.php` and then re-save the permalinks in Settings->Permalinks.
