@@ -409,3 +409,71 @@ Set remote repository URL
 Confirm WP Engine connectivity
  
     ssh git@git.wpengine.com info
+
+# Setting up Git Push for WPEngine
+
+1. Navigate to the ‘[cmengage](https://my.wpengine.com/installs/cmengage)’ instance on WPEngine
+
+2. On the left sidebar, select ‘Git push’
+
+3. Type in developer name with the format cmengage-(yourname)
+
+4. Get your ssh key by going to terminal and inputting:
+    ````
+    $ ssh-keygen -t ed25519 -C "your_email@example.com" -f ~/.ssh/wpegitkey
+    ````
+    ** Be sure to replace your_email@example.com with your own email address
+
+5. Leave the passphrase blank by hitting enter or return again, without typing anything.
+
+6. Press enter or return again to confirm the password entry.
+
+7. Doing this will generate your public/private key pair
+
+8. Print and copy the text of your new public key file, called wpegitkey.pub:
+    ````
+    cat ~/.ssh/wpegitkey.pub
+    ````
+
+9. Paste the entire key into the SSH public key field on WPEngine ([Sites/cmengage/Git push](https://my.wpengine.com/installs/cmengage/git_push))
+
+10. Click ‘Add Developer’
+
+    the changes take a few minutes to register
+
+11. Open terminal
+
+12. To ensure that the repositories are added run:
+
+    ````
+    ssh -v git@git.wpengine.com info
+    ````
+
+13. cd into your local website directory (~/app/public/wp-content/themes/engage)
+
+14. To add production run:
+    ````
+    git remote add production git@git.wpengine.com:production/cmengage.git
+    ````
+15. To add staging run:
+    ````
+    git remote add staging git@git.wpengine.com:staging/cmengage.git
+    ````
+16. To check the remote repositories were added run:
+    ````
+    git remote -v
+    ````
+17. You should see an output like this if all remote repos have been added:
+
+````
+dev     git@git.wpengine.com:production/cmedev.git (fetch)
+dev     git@git.wpengine.com:production/cmedev.git (push)
+origin  https://github.com/engagingnewsproject/enp-platform.git (fetch)
+origin  https://github.com/engagingnewsproject/enp-platform.git (push)
+production      git@git.wpengine.com:production/cmengage.git (fetch)
+production      git@git.wpengine.com:production/cmengage.git (push)
+staging git@git.wpengine.com:production/cmestaging.git (fetch)
+staging git@git.wpengine.com:production/cmestaging.git (push)
+````
+* [WP Engine Git Version Control System Docs](https://wpengine.com/support/git/?_gl=1*dje4od*_ga*MTY2MTM5NTM3Ni4xNjUxNjA0NDQ2*_ga_9HX6WG40N2*MTY2MzYxNTcxNi4yMi4xLjE2NjM2MTY0MzQuMC4wLjA.)
+* [WP Engine Add SSH Key to User Portal Docs](https://wpengine.com/support/git/#Add_SSH_Key_to_User_Portal)
