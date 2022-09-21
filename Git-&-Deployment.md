@@ -418,7 +418,7 @@ Confirm WP Engine connectivity
 
 3. Type in developer name with the format cmengage-(yourname)
 
-4. Get your ssh key by going to terminal and inputting:
+4. Get your ssh key by going to terminal (or for Windows systems, Git Bash) and inputting:
     ````
     $ ssh-keygen -t ed25519 -C "your_email@example.com" -f ~/.ssh/wpegitkey
     ````
