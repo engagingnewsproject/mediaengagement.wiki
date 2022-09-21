@@ -1,4 +1,4 @@
-**[Branching](#branching) | [Deployment Summary](#deployment-summary) | [Troubleshooting](#git-troubleshooting) | [Workflow Diagram](#workflow-diagram) | [Commands](#command-line)**
+**[Branching](#branching) | [Deployment Summary](#deployment-summary) | [Troubleshooting](#git-troubleshooting) | [Workflow Diagram](#workflow-diagram) | [Commands](#command-line) | [WP Engine Git Push](#setting-up-git-push-for-wpengine)**
 
 # Git usage
 
