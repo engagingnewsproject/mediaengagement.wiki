@@ -1,4 +1,6 @@
-# Update social sharing image
+# Manually Assign a Post's Social Image
+
+If the social image is not showing correctly when sharing a research paper you can manually assign the social image. Here's how you do that:
 
 1. Click "Social" under "Rank Math SEO":
 
