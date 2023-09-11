@@ -346,13 +346,19 @@ if it works, commit the merge.
 
 # Command line
 
-`npm` commands
+## `npm` commands
 
-To open a browser window with live reloading run: 
+1. The `.nvmrc` ([/wp-content/themes/engage/.nvmrc](https://github.com/engagingnewsproject/enp-platform/blob/master/wp-content/themes/engage/.nvmrc)) file contains the Node version the project requires. In order to enable the version switch on each dev session you need to first run 
+
+    nvm use
+
+. . . this command will switch your project node version to the version in the `.nvmrc` file. Then you can run the commands below:
+
+2. To open a browser window with live reloading run: 
 
     npm run watch
 
-When you are done, to compile your code & minify for the production server be sure to run:
+3. When you are done, to compile your code & minify for the production server be sure to run:
 
     npm run production
 
