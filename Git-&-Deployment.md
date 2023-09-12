@@ -14,7 +14,7 @@ Important things to remember:
 
 After changes have been pushed to the [Staging Site](https://cmestaging.wpengine.com/) send a link to Kat for review.
 
-# Quick Working `git` Development Guide
+## Quick Guide
 
 1. When you take on a task:
 
