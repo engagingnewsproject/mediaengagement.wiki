@@ -1,8 +1,11 @@
 # First Day on the Job
 
 1. Make sure you have logins for the WordPress site ([mediaengagement.org](mediaengagement.org)), wpengine, and the appropriate permissions for the Github repository. You might have to talk to the lead developer and your manager to get this taken care of.
+
 2. Then visit the [README](https://github.com/engagingnewsproject/enp-platform/blob/master/Readme.md) and get your local environment set up. Using an IDE like Atom or Visual Studio Code makes life easier when it comes to version control and syntax checking, but this is all up to preference.
+
 3. Once the website is working properly on your machine, you're good to begin working. We have a system of tracking ongoing projects using Github issues that you'll use eventually. There will be some projects that don't require any code to be written as you'll be working solely in the admin panel of WordPress. When the time to code does come around, you'll need to follow the steps that we take to keep versioning sound so everyone can work independently. Please read the [Wiki](https://github.com/engagingnewsproject/enp-platform/wiki) on Git Usage to get an understanding of how branching and taking on a project is handled. 
+
 4. Finally, talk to the lead developer and your manager to figure out what would be the best project to get you familiar with WordPress and our code.
 
 If you haven't worked with WordPress before, I encourage you to traverse the admin panel on your local site. Break some things, fix them, change some posts, do anything you think will help you gain familiarity. If something breaks on your local, you can always `git reset --hard origin/master` to get back to a working version at the cost of losing your changes. So create new branches and commit often. 
@@ -29,6 +32,12 @@ Get directory sizes:
 `$ du -h --max-depth 1` 
 
 # Coding and Workflow
+
+## Run the development server
+
+See the [`npm` commands section](https://github.com/engagingnewsproject/enp-platform/wiki/Git-&-Deployment#npm-commands)
+
+## Coding best practices
 
 A collection of general tips and rules of thumb when coding and building a project.
 
