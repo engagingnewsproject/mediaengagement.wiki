@@ -334,7 +334,7 @@ If you get a `failed to push some refs` error like this:
 
        nvm use
 
-    . . . this command will switch your project node version to the version in the `.nvmrc` file. Then you can run the commands below:
+    . . . this command will switch your project node version to the version in the `.nvmrc` file. For windows users, checkout [nvm for windows](https://github.com/coreybutler/nvm-windows). Then you can run the commands below:
 
 2. To open a browser window with live reloading run:
 
