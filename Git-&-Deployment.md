@@ -332,7 +332,7 @@ If you get a `failed to push some refs` error like this:
 
 ### Run local development server
 
-1. The `.nvmrc` ([/wp-content/themes/engage/.nvmrc](https://github.com/engagingnewsproject/enp-platform/blob/master/wp-content/themes/engage/.nvmrc)) file contains the Node version required for the project. In order to enable the version switch on each dev session you need to first run:
+1. The `.nvmrc` ([/wp-content/themes/engage/.nvmrc](https://github.com/engagingnewsproject/enp-platform/blob/master/wp-content/themes/engage/.nvmrc)) file contains the Node version required (node version `16.13.2`) for the project. In order to enable the version switch on each dev session you need to first run:
 
        nvm use
 
