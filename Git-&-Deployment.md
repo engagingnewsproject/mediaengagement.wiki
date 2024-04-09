@@ -261,15 +261,17 @@ There are three sites that make up our deployment flow:
 
 If it is not [a hotfix](#hotfix-branches), the flow for a normal deployment is:
 
-1. _FIRST_ make sure you run `npm run production` before deploying.
+1. ## MUST NOTIFY KAT BEFORE PUSHING TO THE LIVE SITE
 
-2. `master` gets deployed to [https://cmedev.wpengine.com](https://cmedev.wpengine.com) for testing.
+2. _FIRST_ make sure you run `npm run production` before deploying.
+
+3. `master` gets deployed to [https://cmedev.wpengine.com](https://cmedev.wpengine.com) for testing.
 
    ```
    $ git push dev master                    // deploy to dev
    ```
 
-3. If all checks out well, `master` gets merged into `stable`:
+4. If all checks out well, `master` gets merged into `stable`:
 
    ```
    $ git checkout stable                    // change to the stable branch
@@ -283,19 +285,21 @@ If it is not [a hotfix](#hotfix-branches), the flow for a normal deployment is:
    $ git push origin stable --tags                                                // push tag changes
    ```
 
-4. Push stable to staging for testing:
+5. ## MUST NOTIFY KAT BEFORE PUSHING TO THE LIVE SITE
+
+6. Push stable to staging for testing:
 
    ```
    $ git push staging stable                 // push stable to staging
    ```
 
-5. If all checks out well, push stable to production for the launch:
+7. If all checks out well, push stable to production for the launch:
 
    ```
    $ git push production stable              // push stable to production
    ```
 
-6. Login to WP Engine and clear all caches ([view screenshot](https://i.ibb.co/dQY3vR6/Screen-Shot-2021-06-22-at-9-33-49-AM.png)). You can also clear the cache & reset file permissions per-site through the WordPress WP Engine plugin ([view screenshot](https://user-images.githubusercontent.com/30611098/191086368-e0056a02-0c5d-4f8f-a450-01e71e0ff2c3.png)).
+8. Login to WP Engine and clear all caches ([view screenshot](https://i.ibb.co/dQY3vR6/Screen-Shot-2021-06-22-at-9-33-49-AM.png)). You can also clear the cache & reset file permissions per-site through the WordPress WP Engine plugin ([view screenshot](https://user-images.githubusercontent.com/30611098/191086368-e0056a02-0c5d-4f8f-a450-01e71e0ff2c3.png)).
 
 # Git Troubleshooting
 
