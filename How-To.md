@@ -1,3 +1,9 @@
+## Edit Team-member to Alumni 
+
+[![Watch Edit Team-member to Alumni video](https://github.com/user-attachments/assets/45f792a3-b493-47ee-9826-e2af62d59522)](https://streamable.com/9kd710)
+
+**[Watch Edit Team-member to Alumni video](https://streamable.com/9kd710)**
+
 # Manually Assign a Post's Social Image
 
 If the social image is not showing correctly when sharing a research paper you can manually assign the social image. Here's how you do that:
