@@ -1,7 +1,8 @@
-## Edit Team-member to Alumni 
+# Edit Team-member to Alumni 
 
-[![Watch Edit Team-member to Alumni video](https://github.com/user-attachments/assets/45f792a3-b493-47ee-9826-e2af62d59522)](https://streamable.com/9kd710)
-
+<a href="https://streamable.com/9kd710" target="_blank">
+  <img src="https://github.com/user-attachments/assets/45f792a3-b493-47ee-9826-e2af62d59522" alt="Watch Edit Team-member to Alumni video">
+</a>
 **[Watch Edit Team-member to Alumni video](https://streamable.com/9kd710)**
 
 # Manually Assign a Post's Social Image
