@@ -1,3 +1,58 @@
+# NEW
+
+## Proxy Media Files from Production Site
+
+To reduce the size of your local WordPress installation while still being able to access media files, you can configure your local Nginx server to proxy requests for media files to your production site.
+
+### Steps to Set Up Proxying
+
+1. **Navigate to the Nginx Configuration Directory**
+   - Go to the root directory of your local WordPress installation.
+   - Navigate to the `/conf/nginx` directory.
+
+2. **Create a New Configuration File**
+   - Create a new file named `uploads-proxy.conf` in the `/conf/nginx` directory.
+
+3. **Add Proxy Configuration**
+   - Paste the following content into the `uploads-proxy.conf` file, replacing `https://www.mediaengagement.org/wp-content/uploads/` with the URL of your production site's uploads directory:
+     ```nginx
+     location ~ ^/wp-content/uploads/(.*) {
+         if (!-e $request_filename) {
+             rewrite ^/wp-content/uploads/(.*) https://www.mediaengagement.org/wp-content/uploads/$1 redirect;
+         }
+     }
+     ```
+
+4. **Modify the Main Nginx Configuration File**
+   - Open the `site.conf.hbs` file in the `/conf/nginx` directory.
+   - Locate the WordPress rules section:
+     ```nginx
+     #
+     # WordPress Rules
+     #
+     {{#unless site.multiSite}}
+     include includes/wordpress-single.conf;
+     {{else}}
+     include includes/wordpress-multi.conf;
+     {{/unless}}
+     ```
+   - Add the following lines after the WordPress rules section to include the `uploads-proxy.conf` file:
+     ```nginx
+     #
+     # Proxy requests to the upload directory to the production site
+     #
+     include uploads-proxy.conf;
+     ```
+
+5. **Save and Restart**
+   - Save the changes to the `site.conf.hbs` file.
+   - Restart your local site using the Local by Flywheel control panel.
+
+6. **Verify the Configuration**
+   - Load your local site in the browser to ensure that the images are now being loaded from the production site's uploads directory.
+
+
+
 # First Day on the Job
 
 1. Make sure you have logins for the WordPress site ([mediaengagement.org](mediaengagement.org)), wpengine, and the appropriate permissions for the Github repository. You might have to talk to the lead developer and your manager to get this taken care of.
