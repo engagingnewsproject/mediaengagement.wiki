@@ -1,62 +1,34 @@
-Welcome to the `mediaengagement.org` wiki!
+Welcome to the mediaengagement.org wiki.
+
+**Canonical docs live in the GitHub repo** under [`docs/`](https://github.com/engagingnewsproject/mediaengagement/blob/master/docs/README.md). Edit those files in pull requests — do not grow long-form content here.
 
 **Set Up**
 ___
 
-* [First Day on the Job](https://github.com/engagingnewsproject/mediaengagement/wiki/Development#first-day-on-the-job)
-
-* [Coding](https://github.com/engagingnewsproject/mediaengagement/wiki/Development#coding-and-workflow)
+* [Getting Started](https://github.com/engagingnewsproject/mediaengagement/blob/master/docs/getting-started.md) — first day + full local install
 
 **Using Git**
 ___
 
-* [Git Usage](https://github.com/engagingnewsproject/mediaengagement/wiki/Git-&-Deployment#git-usage)
-
-* [Quick Working Development Guide](https://github.com/engagingnewsproject/mediaengagement/wiki/Git-&-Deployment#quick-working-development-guide)
-
-* [Branching](https://github.com/engagingnewsproject/mediaengagement/wiki/Git-&-Deployment#branching)
-
-* [Deployment](https://github.com/engagingnewsproject/mediaengagement/wiki/Git-&-Deployment#deployment-summary)
-
-* [Git Troubleshooting](https://github.com/engagingnewsproject/mediaengagement/wiki/Git-&-Deployment#git-troubleshooting)
-
-* [Workflow Diagram](https://github.com/engagingnewsproject/mediaengagement/wiki/Git-&-Deployment#workflow-diagram)
-
-* [Command Line](https://github.com/engagingnewsproject/mediaengagement/wiki/Git-&-Deployment#command-line)
+* [Git](https://github.com/engagingnewsproject/mediaengagement/blob/master/docs/git.md) — branching, PRs, yarn (no deploy)
 
 **Coding**
 ___
 
-* [SCSS](https://github.com/engagingnewsproject/mediaengagement/wiki/Development#css-via-scss)
+* [Coding](https://github.com/engagingnewsproject/mediaengagement/blob/master/docs/coding.md) — theme structure, SCSS, Timber
 
-* [`npm` Commands](https://github.com/engagingnewsproject/mediaengagement/wiki/Development#npm-commands)
-
-* [Terminal Command Reference](https://github.com/engagingnewsproject/mediaengagement/wiki/Development#terminal-commands)
-
-* [SSH Commands](https://github.com/engagingnewsproject/mediaengagement/wiki/Development#ssh-commands)
-
-**WordPress**
+**WordPress & recipes**
 ___
 
-* [WordPress hooks and filters](https://github.com/engagingnewsproject/mediaengagement/wiki/WordPress#wordpress-hooks-and-filters)
+* [WordPress](https://github.com/engagingnewsproject/mediaengagement/blob/master/docs/wordpress.md) — concepts, Rank Math
+* [How To](https://github.com/engagingnewsproject/mediaengagement/blob/master/docs/how-to.md) — short recipes
 
-* [Images](https://github.com/engagingnewsproject/mediaengagement/wiki/WordPress#images)
-
-* [Editing](https://github.com/engagingnewsproject/mediaengagement/wiki/WordPress#editing)
-
-* [Plugins](https://github.com/engagingnewsproject/mediaengagement/wiki/WordPress#plugins-1)
-
-  * [ENP Registration Plugin](https://github.com/engagingnewsproject/mediaengagement/wiki/WordPress#enp-registration-plugin)
-
-  * [SEO / Rank Math](https://github.com/engagingnewsproject/mediaengagement/wiki/WordPress#seo--rank-math)
-
-* [ACF How To](https://github.com/engagingnewsproject/mediaengagement/wiki/Development#acf-how-to)
-
-**Extras**
+**Lead only**
 ___
 
-* [Resources](https://github.com/engagingnewsproject/mediaengagement/wiki/Development#resources)
+* [Lead Only](https://github.com/engagingnewsproject/mediaengagement/blob/master/docs/lead-only.md) — deploy, SSH, WP Engine
 
-* [Links](https://github.com/engagingnewsproject/mediaengagement/wiki/Development#links)
+**Docs index**
+___
 
-Here we document everything there is to know about development on `mediaengagement` for [https://mediaengagement.org/](https://mediaengagement.org/).
+* [docs/README.md](https://github.com/engagingnewsproject/mediaengagement/blob/master/docs/README.md)
