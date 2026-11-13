@@ -1,4 +1,4 @@
-Welcome to the `enp-platform` wiki!
+Welcome to the `mediaengagement.org` wiki!
 
 **Set Up**
 ___
