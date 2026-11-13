@@ -57,9 +57,9 @@ To reduce the size of your local WordPress installation while still being able t
 
 1. Make sure you have logins for the WordPress site ([mediaengagement.org](mediaengagement.org)), wpengine, and the appropriate permissions for the Github repository. You might have to talk to the lead developer and your manager to get this taken care of.
 
-2. Then visit the [README](https://github.com/engagingnewsproject/enp-platform/blob/master/Readme.md) and get your local environment set up. Using an IDE like Atom or Visual Studio Code makes life easier when it comes to version control and syntax checking, but this is all up to preference.
+2. Then visit the [README](https://github.com/engagingnewsproject/mediaengagement/blob/master/Readme.md) and get your local environment set up. Using an IDE like Atom or Visual Studio Code makes life easier when it comes to version control and syntax checking, but this is all up to preference.
 
-3. Once the website is working properly on your machine, you're good to begin working. We have a system of tracking ongoing projects using Github issues that you'll use eventually. There will be some projects that don't require any code to be written as you'll be working solely in the admin panel of WordPress. When the time to code does come around, you'll need to follow the steps that we take to keep versioning sound so everyone can work independently. Please read the [Wiki](https://github.com/engagingnewsproject/enp-platform/wiki) on Git Usage to get an understanding of how branching and taking on a project is handled. 
+3. Once the website is working properly on your machine, you're good to begin working. We have a system of tracking ongoing projects using Github issues that you'll use eventually. There will be some projects that don't require any code to be written as you'll be working solely in the admin panel of WordPress. When the time to code does come around, you'll need to follow the steps that we take to keep versioning sound so everyone can work independently. Please read the [Wiki](https://github.com/engagingnewsproject/mediaengagement/wiki) on Git Usage to get an understanding of how branching and taking on a project is handled. 
 
 4. Finally, talk to the lead developer and your manager to figure out what would be the best project to get you familiar with WordPress and our code.
 
@@ -67,7 +67,7 @@ If you haven't worked with WordPress before, I encourage you to traverse the adm
 
 When it comes to the code, you'll be working under the engage directory `~/Local Sites/mediaengagementorg/app/public/wp-content/themes/engage`. It will take some time to get used to the structure and knowing where in the code you need to access for your project. To help get you going in the right direction, if the change you're making is to the front-end you'll want to look inside the templates folder and scss under assets. Backend logic and querying happen inside of PHP files, the src folder has a lot of it, but there are some lose PHP files out and about. 
 
-- [Learn more about the Engage Theme Structure](https://github.com/engagingnewsproject/enp-platform/wiki/Coding-and-Workflow#engage-structure).
+- [Learn more about the Engage Theme Structure](https://github.com/engagingnewsproject/mediaengagement/wiki/Coding-and-Workflow#engage-structure).
 
 It might be a little overwhelming at first, but after a couple of weeks, things will begin to make sense. You'll be on your way to making big changes in no time. Don't hesitate to ask for help from each other if you get stuck. Welcome to the CME team!
 
@@ -159,11 +159,11 @@ _the long version_
     *   cd into ~/Local Sites/mediaengagementorg/app/public and enter the following commands
         ```
         git init
-        git remote add origin https://github.com/engagingnewsproject/enp-platform.git
+        git remote add origin https://github.com/engagingnewsproject/mediaengagement.git
         ```
     *   If you are re-adding the origin and get a `Remote origin already exists` error run:
         ```
-        git remote set-url origin https://github.com/engagingnewsproject/enp-platform.git
+        git remote set-url origin https://github.com/engagingnewsproject/mediaengagement.git
         ```
     *   And then fetch from origin:
         ```
@@ -216,7 +216,7 @@ Get directory sizes:
 
 ## Run the development server
 
-See the [`npm` commands section](https://github.com/engagingnewsproject/enp-platform/wiki/Git-&-Deployment#npm-commands)
+See the [`npm` commands section](https://github.com/engagingnewsproject/mediaengagement/wiki/Git-&-Deployment#npm-commands)
 
 ## Coding best practices
 
@@ -455,7 +455,7 @@ Engage is based on the [Timber Framework](https://upstatement.com/timber/) using
 
 #### Working on tasks
 
-Read through our [Issue Tracking and Git Usage](https://github.com/engagingnewsproject/enp-platform/wiki/Git-Usage) wiki for details.
+Read through our [Issue Tracking and Git Usage](https://github.com/engagingnewsproject/mediaengagement/wiki/Git-Usage) wiki for details.
 
 # ACF How To
 

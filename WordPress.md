@@ -89,4 +89,4 @@ Important links:
 
   ![Screen Shot 2021-07-15 at 11 05 37 AM](https://user-images.githubusercontent.com/30611098/125836219-36b56b4d-f995-45c1-b004-3c3ac8325ba9.png)
 
-- [Also, check out these Rank Math pages for more help.](https://github.com/engagingnewsproject/enp-platform/wiki/WordPress-Plugins#rank-math)
+- [Also, check out these Rank Math pages for more help.](https://github.com/engagingnewsproject/mediaengagement/wiki/WordPress-Plugins#rank-math)

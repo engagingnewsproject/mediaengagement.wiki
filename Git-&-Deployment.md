@@ -60,7 +60,7 @@ After changes have been pushed to the [Staging Site](https://cmestaging.wpengine
 
    - It will either be merged or comments will be left so you can finish up the issue. Go ahead and repeat from #1 while you wait for the review.
 
-   - For deployment flow, see the [Deployment Summary](https://github.com/engagingnewsproject/enp-platform/wiki/Development#deployment-summary).
+   - For deployment flow, see the [Deployment Summary](https://github.com/engagingnewsproject/mediaengagement/wiki/Development#deployment-summary).
 
 ## Branching
 
@@ -336,7 +336,7 @@ If you get a `failed to push some refs` error like this:
 
 ### Run local development server
 
-1. The `.nvmrc` ([/wp-content/themes/engage/.nvmrc](https://github.com/engagingnewsproject/enp-platform/blob/master/wp-content/themes/engage/.nvmrc)) file contains the Node version required (node version `16.13.2`) for the project. In order to enable the version switch on each dev session you need to first run:
+1. The `.nvmrc` ([/wp-content/themes/engage/.nvmrc](https://github.com/engagingnewsproject/mediaengagement/blob/master/wp-content/themes/engage/.nvmrc)) file contains the Node version required (node version `16.13.2`) for the project. In order to enable the version switch on each dev session you need to first run:
 
        nvm use
 
@@ -461,8 +461,8 @@ Confirm WP Engine connectivity
 ```
 dev     git@git.wpengine.com:production/cmedev.git (fetch)
 dev     git@git.wpengine.com:production/cmedev.git (push)
-origin  https://github.com/engagingnewsproject/enp-platform.git (fetch)
-origin  https://github.com/engagingnewsproject/enp-platform.git (push)
+origin  https://github.com/engagingnewsproject/mediaengagement.git (fetch)
+origin  https://github.com/engagingnewsproject/mediaengagement.git (push)
 production      git@git.wpengine.com:production/cmengage.git (fetch)
 production      git@git.wpengine.com:production/cmengage.git (push)
 staging git@git.wpengine.com:production/cmestaging.git (fetch)
